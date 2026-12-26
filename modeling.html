@@ -4,19 +4,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Kenisha's Portfolio</title>
+  <title>Modeling | Kenisha Gabriella</title>
+  <meta name="description" content="Photo shoots from 2021 to 2024, from jeans to studio portraits.">
+  <link rel="icon" type="image/png" href="IMAGES/ICON.png">
   <link rel="stylesheet" href="modeling.css"/>
+  <link rel="stylesheet" href="animations.css"/>
+  <link rel="stylesheet" href="play.css"/>
 </head>
 
 <body>
+<a class="skip" href="#main">Skip to content</a>
+
   <header>
       <nav class="navbar">
-      <div class="logo"><a href="index.html"><img src="IMAGES/LOGO.png" style="width:128px;height:128px;" ></a></div>
-        <div class="burger" onclick="toggleMenu()">
-          <div class="bar"></div>
-          <div class="bar"></div>
-          <div class="bar"></div>
-        </div>
+      <div class="logo"><a href="index.html"><img src="IMAGES/LOGO.png" class="logo-img" alt="Kenisha, home"></a></div>
+        <button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks" onclick="toggleMenu()"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
 
   <!-- Navigation Links -->
       <ul class="nav-links" id="navLinks">
@@ -35,25 +37,44 @@
   </header>
 
 
-  <section class="parallax-section-1">
+  <section class="page-head" id="main">
+    <div class="page-title">
+      <div class="page-sticker"><span class="desk-art" style="view-transition-name:sticker-modeling"><span class="polaroid"><span class="polaroid-tape"></span><img src="IMAGES/PROFILE 2.jpg" alt="" draggable="false"></span></span></div>
+      <h1><em>Modeling</em></h1>
+    </div>
+    <p>Pick a shoot, or scroll through them all</p>
+    <nav class="deal deal-shoots" aria-label="Photo shoots">
+      <a class="deal-card" href="#shoot-1" aria-label="Flwrsect Jeans, Aug 2024"><span class="polaroid"><img src="MODELING/COVERS/1.jpg" alt=""><span class="polaroid-date">Aug 2024</span></span></a>
+      <a class="deal-card" href="#shoot-2" aria-label="Photography class, dark studio, Apr 2024"><span class="polaroid"><img src="MODELING/COVERS/2.jpg" alt=""><span class="polaroid-date">Apr 2024</span></span></a>
+      <a class="deal-card" href="#shoot-3" aria-label="Photography class, sunglasses and lollipop, Apr 2024"><span class="polaroid"><img src="MODELING/COVERS/3.jpg" alt=""><span class="polaroid-date">Apr 2024</span></span></a>
+      <a class="deal-card" href="#shoot-4" aria-label="Photography class, leather jacket, Feb 2024"><span class="polaroid"><img src="MODELING/COVERS/4.jpg" alt=""><span class="polaroid-date">Feb 2024</span></span></a>
+      <a class="deal-card" href="#shoot-5" aria-label="Photography class, bass guitar, Feb 2024"><span class="polaroid"><img src="MODELING/COVERS/5.jpg" alt=""><span class="polaroid-date">Feb 2024</span></span></a>
+      <a class="deal-card" href="#shoot-6" aria-label="Pre-Sweet, silver dress, Dec 2021"><span class="polaroid"><img src="MODELING/COVERS/6.jpg" alt=""><span class="polaroid-date">Dec 2021</span></span></a>
+      <a class="deal-card" href="#shoot-7" aria-label="Pre-Sweet, red dress, Dec 2021"><span class="polaroid"><img src="MODELING/COVERS/7.jpg" alt=""><span class="polaroid-date">Dec 2021</span></span></a>
+      <a class="deal-card" href="#shoot-8" aria-label="Pre-Sweet, portraits, Dec 2021"><span class="polaroid"><img src="MODELING/COVERS/8.jpg" alt=""><span class="polaroid-date">Dec 2021</span></span></a>
+    </nav>
+    
+  </section>
+
+  <section id="shoot-1" class="parallax-section-1">
     <div class="parallax-text">
       <h2 class="content-title">Flwrsect</h2>
       <h2 class="content-title sub">Jeans</h2>
     </div>
   </section>
     <div class="content">
-    <img src="MODELING/CFE-9064.jpg">
-    <img src="MODELING/CFE-9117.jpg">
-    <img src="MODELING/CFE-9150.jpg">
-    <img src="MODELING/CFE-9579.jpg">
-    <img src="MODELING/CFE-9108.jpg">
-    <img src="MODELING/CFE-9241.jpg">
+    <img src="WEB/MODELING/CFE-9064.jpg" data-full="WEB/MODELING/CFE-9064 LARGE.jpg" alt="Kenisha modeling for Flwrsect Jeans, photo 1" loading="lazy">
+    <img src="WEB/MODELING/CFE-9117.jpg" data-full="WEB/MODELING/CFE-9117 LARGE.jpg" alt="Kenisha modeling for Flwrsect Jeans, photo 2" loading="lazy">
+    <img src="WEB/MODELING/CFE-9150.jpg" data-full="WEB/MODELING/CFE-9150 LARGE.jpg" alt="Kenisha modeling for Flwrsect Jeans, photo 3" loading="lazy">
+    <img src="WEB/MODELING/CFE-9579.jpg" data-full="WEB/MODELING/CFE-9579 LARGE.jpg" alt="Kenisha modeling for Flwrsect Jeans, photo 4" loading="lazy">
+    <img src="WEB/MODELING/CFE-9108.jpg" data-full="WEB/MODELING/CFE-9108 LARGE.jpg" alt="Kenisha modeling for Flwrsect Jeans, photo 5" loading="lazy">
+    <img src="WEB/MODELING/CFE-9241.jpg" data-full="WEB/MODELING/CFE-9241 LARGE.jpg" alt="Kenisha modeling for Flwrsect Jeans, photo 6" loading="lazy">
     </div>
     <div class="calender">
         <p>August 2024</p>
     </div>
 
-    <section class="parallax-section-2">
+    <section id="shoot-2" class="parallax-section-2">
       <div class="parallax-text">
         <h2 class="content-title">Photography Class</h2>
         <span class="domain"></span>
@@ -61,18 +82,18 @@
       </div>
     </section>
       <div class="content">
-      <img src="MODELING/IMG-8600.JPG">
-      <img src="MODELING/IMG-8650.JPG">
-      <img src="MODELING/IMG-8665.JPG">
-      <img src="MODELING/IMG-8983.JPG">
-      <img src="MODELING/IMG-8944.JPG">
-      <img src="MODELING/IMG-8985-2.JPG">
+      <img src="WEB/MODELING/IMG-8600.jpg" data-full="WEB/MODELING/IMG-8600 LARGE.jpg" alt="Kenisha modeling for a dark studio shoot, photo 1" loading="lazy">
+      <img src="WEB/MODELING/IMG-8650.jpg" data-full="WEB/MODELING/IMG-8650 LARGE.jpg" alt="Kenisha modeling for a dark studio shoot, photo 2" loading="lazy">
+      <img src="WEB/MODELING/IMG-8665.jpg" data-full="WEB/MODELING/IMG-8665 LARGE.jpg" alt="Kenisha modeling for a dark studio shoot, photo 3" loading="lazy">
+      <img src="WEB/MODELING/IMG-8983.jpg" data-full="WEB/MODELING/IMG-8983 LARGE.jpg" alt="Kenisha modeling for a dark studio shoot, photo 4" loading="lazy">
+      <img src="WEB/MODELING/IMG-8944.jpg" data-full="WEB/MODELING/IMG-8944 LARGE.jpg" alt="Kenisha modeling for a dark studio shoot, photo 5" loading="lazy">
+      <img src="WEB/MODELING/IMG-8985-2.jpg" data-full="WEB/MODELING/IMG-8985-2 LARGE.jpg" alt="Kenisha modeling for a dark studio shoot, photo 6" loading="lazy">
       </div>
       <div class="calender">
           <p>April 2024</p>
       </div>
 
-    <section class="parallax-section-3">
+    <section id="shoot-3" class="parallax-section-3">
       <div class="parallax-text">
         <h2 class="content-title">Photography Class</h2>
         <span class="domain-1"></span>
@@ -80,17 +101,17 @@
       </div>
     </section>
       <div class="content">
-      <img src="MODELING/9Z6A9390.JPG">
-      <img src="MODELING/9Z6A9423.jpg">
-      <img src="MODELING/9Z6A9428.jpg">
-      <img src="MODELING/9Z6A9445.jpg">
-      <img src="MODELING/9Z6A9450 2.jpg">
+      <img src="WEB/MODELING/9Z6A9390.jpg" data-full="WEB/MODELING/9Z6A9390 LARGE.jpg" alt="Kenisha modeling for a sunglasses and lollipop shoot, photo 1" loading="lazy">
+      <img src="WEB/MODELING/9Z6A9423.jpg" data-full="WEB/MODELING/9Z6A9423 LARGE.jpg" alt="Kenisha modeling for a sunglasses and lollipop shoot, photo 2" loading="lazy">
+      <img src="WEB/MODELING/9Z6A9428.jpg" data-full="WEB/MODELING/9Z6A9428 LARGE.jpg" alt="Kenisha modeling for a sunglasses and lollipop shoot, photo 3" loading="lazy">
+      <img src="WEB/MODELING/9Z6A9445.jpg" data-full="WEB/MODELING/9Z6A9445 LARGE.jpg" alt="Kenisha modeling for a sunglasses and lollipop shoot, photo 4" loading="lazy">
+      <img src="WEB/MODELING/9Z6A9450 2.jpg" data-full="WEB/MODELING/9Z6A9450 2 LARGE.jpg" alt="Kenisha modeling for a sunglasses and lollipop shoot, photo 5" loading="lazy">
       </div>
       <div class="calender">
           <p>April 2024</p>
       </div>
 
-    <section class="parallax-section-4">
+    <section id="shoot-4" class="parallax-section-4">
       <div class="parallax-text">
         <h2 class="content-title">Photography Class</h2>
         <span class="domain-2"></span>
@@ -98,18 +119,18 @@
       </div>
     </section>
       <div class="content">
-      <img src="MODELING/IMG_9720.png">
-      <img src="MODELING/IMG_9637.png">
-      <img src="MODELING/IMG_9699.png">
-      <img src="MODELING/IMG_9639.png">
-      <img src="MODELING/IMG_9715.png">
-      <img src="MODELING/IMG_9729 copy.JPG">
+      <img src="WEB/MODELING/IMG_9720.jpg" data-full="WEB/MODELING/IMG_9720 LARGE.jpg" alt="Kenisha modeling for a leather jacket shoot, photo 1" loading="lazy">
+      <img src="WEB/MODELING/IMG_9637.jpg" data-full="WEB/MODELING/IMG_9637 LARGE.jpg" alt="Kenisha modeling for a leather jacket shoot, photo 2" loading="lazy">
+      <img src="WEB/MODELING/IMG_9699.jpg" data-full="WEB/MODELING/IMG_9699 LARGE.jpg" alt="Kenisha modeling for a leather jacket shoot, photo 3" loading="lazy">
+      <img src="WEB/MODELING/IMG_9639.jpg" data-full="WEB/MODELING/IMG_9639 LARGE.jpg" alt="Kenisha modeling for a leather jacket shoot, photo 4" loading="lazy">
+      <img src="WEB/MODELING/IMG_9715.jpg" data-full="WEB/MODELING/IMG_9715 LARGE.jpg" alt="Kenisha modeling for a leather jacket shoot, photo 5" loading="lazy">
+      <img src="WEB/MODELING/IMG_9729 copy.jpg" data-full="WEB/MODELING/IMG_9729 copy LARGE.jpg" alt="Kenisha modeling for a leather jacket shoot, photo 6" loading="lazy">
       </div>
       <div class="calender">
           <p>February 2024</p>
       </div>
 
-    <section class="parallax-section-5">
+    <section id="shoot-5" class="parallax-section-5">
       <div class="parallax-text">
         <h2 class="content-title">Photography Class</h2>
         <span class="domain-4"></span>
@@ -117,18 +138,18 @@
       </div>
     </section>
       <div class="content">
-      <img src="MODELING/IMG_6117.jpg">
-      <img src="MODELING/IMG_6010.jpg">
-      <img src="MODELING/IMG_6015.jpg">
-      <img src="MODELING/IMG_6032.jpg">
-      <img src="MODELING/IMG_6041.jpg">
-      <img src="MODELING/IMG_6136.jpg">
+      <img src="WEB/MODELING/IMG_6117.jpg" data-full="WEB/MODELING/IMG_6117 LARGE.jpg" alt="Kenisha modeling for a bass guitar shoot, photo 1" loading="lazy">
+      <img src="WEB/MODELING/IMG_6010.jpg" data-full="WEB/MODELING/IMG_6010 LARGE.jpg" alt="Kenisha modeling for a bass guitar shoot, photo 2" loading="lazy">
+      <img src="WEB/MODELING/IMG_6015.jpg" data-full="WEB/MODELING/IMG_6015 LARGE.jpg" alt="Kenisha modeling for a bass guitar shoot, photo 3" loading="lazy">
+      <img src="WEB/MODELING/IMG_6032.jpg" data-full="WEB/MODELING/IMG_6032 LARGE.jpg" alt="Kenisha modeling for a bass guitar shoot, photo 4" loading="lazy">
+      <img src="WEB/MODELING/IMG_6041.jpg" data-full="WEB/MODELING/IMG_6041 LARGE.jpg" alt="Kenisha modeling for a bass guitar shoot, photo 5" loading="lazy">
+      <img src="WEB/MODELING/IMG_6136.jpg" data-full="WEB/MODELING/IMG_6136 LARGE.jpg" alt="Kenisha modeling for a bass guitar shoot, photo 6" loading="lazy">
       </div>
       <div class="calender">
           <p>February 2024</p>
       </div>
 
-      <section class="parallax-section-6">
+      <section id="shoot-6" class="parallax-section-6">
         <div class="parallax-text">
           <h2 class="content-title">Pre-</h2>
           <span class="domain-5"></span>
@@ -136,12 +157,12 @@
         </div>
       </section>
         <div class="content">
-        <img src="MODELING/IMG_7523_Original copy.JPG">
-        <img src="MODELING/IMG_7548_Original copy.JPG">
-        <img src="MODELING/IMG_7579_Original copy.JPG">
-        <img src="MODELING/IMG_7593_Original copy.JPG">
-        <img src="MODELING/IMG_7610_Original copy.JPG">
-        <img src="MODELING/IMG_6984 copy.JPG">
+        <img src="WEB/MODELING/IMG_7523_Original copy.jpg" data-full="WEB/MODELING/IMG_7523_Original copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet shoot in a silver dress, photo 1" loading="lazy">
+        <img src="WEB/MODELING/IMG_7548_Original copy.jpg" data-full="WEB/MODELING/IMG_7548_Original copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet shoot in a silver dress, photo 2" loading="lazy">
+        <img src="WEB/MODELING/IMG_7579_Original copy.jpg" data-full="WEB/MODELING/IMG_7579_Original copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet shoot in a silver dress, photo 3" loading="lazy">
+        <img src="WEB/MODELING/IMG_7593_Original copy.jpg" data-full="WEB/MODELING/IMG_7593_Original copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet shoot in a silver dress, photo 4" loading="lazy">
+        <img src="WEB/MODELING/IMG_7610_Original copy.jpg" data-full="WEB/MODELING/IMG_7610_Original copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet shoot in a silver dress, photo 5" loading="lazy">
+        <img src="WEB/MODELING/IMG_6984 copy.jpg" data-full="WEB/MODELING/IMG_6984 copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet shoot in a silver dress, photo 6" loading="lazy">
       </div>
       <div class="calender">
             <p>December 2021</p>
@@ -149,7 +170,7 @@
 
 
 
-      <section class="parallax-section-7">
+      <section id="shoot-7" class="parallax-section-7">
         <div class="parallax-text">
           <h2 class="content-title">Pre-</h2>
           <span class="domain-6"></span>
@@ -157,18 +178,18 @@
         </div>
       </section>
         <div class="content">
-        <img src="MODELING/IMG_8033-1_Original copy.JPG">
-        <img src="MODELING/IMG_8017-1_Original copy.JPG">
-        <img src="MODELING/IMG_7820-1_Original copy.JPG">
-        <img src="MODELING/IMG_7964_Original copy.JPG">
-        <img src="MODELING/IMG_8007-1_Original copy.JPG">
-        <img src="MODELING/IMG_7885-1_Original copy.JPG">
+        <img src="WEB/MODELING/IMG_8033-1_Original copy.jpg" data-full="WEB/MODELING/IMG_8033-1_Original copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet shoot in gowns, photo 1" loading="lazy">
+        <img src="WEB/MODELING/IMG_8017-1_Original copy.jpg" data-full="WEB/MODELING/IMG_8017-1_Original copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet shoot in gowns, photo 2" loading="lazy">
+        <img src="WEB/MODELING/IMG_7820-1_Original copy.jpg" data-full="WEB/MODELING/IMG_7820-1_Original copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet shoot in gowns, photo 3" loading="lazy">
+        <img src="WEB/MODELING/IMG_7964_Original copy.jpg" data-full="WEB/MODELING/IMG_7964_Original copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet shoot in gowns, photo 4" loading="lazy">
+        <img src="WEB/MODELING/IMG_8007-1_Original copy.jpg" data-full="WEB/MODELING/IMG_8007-1_Original copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet shoot in gowns, photo 5" loading="lazy">
+        <img src="WEB/MODELING/IMG_7885-1_Original copy.jpg" data-full="WEB/MODELING/IMG_7885-1_Original copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet shoot in gowns, photo 6" loading="lazy">
         </div>
         <div class="calender">
             <p>December 2021</p>
         </div>
 
-      <section class="parallax-section-8">
+      <section id="shoot-8" class="parallax-section-8">
         <div class="parallax-text">
           <h2 class="content-title">Pre-</h2>
           <span class="domain-7"></span>
@@ -176,19 +197,59 @@
         </div>
       </section>
         <div class="content">
-        <img src="MODELING/IMG_6976 copy.JPG">
-        <img src="MODELING/IMG_7511-1_Original copy.JPG">
-        <img src="MODELING/IMG_6977 copy.JPG">
-        <img src="MODELING/IMG_7412_Original copy.JPG">
-        <img src="MODELING/IMG_6979 copy.JPG">
-        <img src="MODELING/IMG_7459_Original copy.JPG">
+        <img src="WEB/MODELING/IMG_6976 copy.jpg" data-full="WEB/MODELING/IMG_6976 copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet portrait shoot, photo 1" loading="lazy">
+        <img src="WEB/MODELING/IMG_7511-1_Original copy.jpg" data-full="WEB/MODELING/IMG_7511-1_Original copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet portrait shoot, photo 2" loading="lazy">
+        <img src="WEB/MODELING/IMG_6977 copy.jpg" data-full="WEB/MODELING/IMG_6977 copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet portrait shoot, photo 3" loading="lazy">
+        <img src="WEB/MODELING/IMG_7412_Original copy.jpg" data-full="WEB/MODELING/IMG_7412_Original copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet portrait shoot, photo 4" loading="lazy">
+        <img src="WEB/MODELING/IMG_6979 copy.jpg" data-full="WEB/MODELING/IMG_6979 copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet portrait shoot, photo 5" loading="lazy">
+        <img src="WEB/MODELING/IMG_7459_Original copy.jpg" data-full="WEB/MODELING/IMG_7459_Original copy LARGE.jpg" alt="Kenisha modeling for a Pre-Sweet portrait shoot, photo 6" loading="lazy">
       </div>
       <div class="calender">
         <p>December 2021</p>
     </div>
 
 
+<!-- Lightbox Gallery Overlay -->
+<div class="lightbox-overlay">
+  <button class="lightbox-close" aria-label="Close">✕</button>
+  <button class="lightbox-nav lightbox-prev" aria-label="Previous photo">‹</button>
+  <button class="lightbox-nav lightbox-next" aria-label="Next photo">›</button>
+  <img src="" alt="Full view">
+</div>
+
 </body>
+    <!-- The desk again, minus this page's object -->
+    <section class="dock">
+      <h2>Where<span class="circle">next?</span></h2>
+      <div class="dock-mat">
+        <a class="dock-item" href="content.html"><span class="desk-art"><svg viewBox="0 0 170 150" stroke="#084c61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <rect x="12" y="50" width="146" height="92" rx="6" fill="#cbebea"/>
+            <path d="M12 74H158M62 74V142M110 74V142" stroke-width="3"/>
+            <path d="M76 96L98 108L76 120Z" fill="#D84727"/>
+            <g class="clap-arm"><rect x="12" y="26" width="146" height="22" rx="4" fill="#f7eee3"/>
+            <path d="M34 26L22 48H44L56 26ZM78 26L66 48H88L100 26ZM122 26L110 48H132L144 26Z" fill="#084c61" stroke="none"/></g>
+          </svg></span><span class="desk-label">Content</span></a>
+        <a class="dock-item" href="artsandmedia.html"><span class="desk-art"><svg viewBox="0 0 220 170" stroke="#084c61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M12 22Q60 8 110 24Q160 8 208 22V156Q160 142 110 158Q60 142 12 156Z" fill="#fff"/>
+            <path d="M110 24V158" stroke-width="3"/>
+            <path d="M32 76Q46 62 60 76M70 76Q84 62 98 76M38 94Q65 118 92 94" fill="none" stroke="#D84727"/>
+            <path d="M128 58Q160 46 192 56M128 80Q160 68 192 78M128 102Q148 94 164 98" fill="none" stroke="#9fd8d6"/>
+            <g class="pencil"><path d="M166 100L174 84L214 28L228 38L188 94Z" fill="#D84727"/><path d="M166 100L174 84L188 94Z" fill="#f7eee3"/><path d="M206 39L220 49" stroke-width="3"/></g>
+          </svg></span><span class="desk-label">Arts and Media</span></a>
+        <a class="dock-item" href="index.html#message"><span class="desk-art"><svg viewBox="0 0 160 116" stroke="#084c61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <rect x="8" y="22" width="144" height="86" rx="5" fill="#9fd8d6"/>
+            <path class="env-back" d="M10 22H150L80 -26Z" fill="#9fd8d6"/>
+            <g class="env-letter"><rect x="24" y="30" width="112" height="75" fill="#fff"/><path d="M40 46H104M40 58H118" stroke-width="3" stroke="#D84727"/></g>
+            <path d="M8 26V104Q8 108 12 108H148Q152 108 152 104V26L80 78Z" fill="#cbebea"/>
+            <path class="env-flap" d="M10 22H150L80 76Z" fill="#cbebea"/>
+          </svg></span><span class="desk-label">Leave me a note</span></a>
+        <a class="dock-item" href="https://kenoijam.github.io/Gratitude-Garden/v2/index.html" target="_blank" rel="noopener"><span class="desk-art"><svg viewBox="0 0 120 170" stroke="#084c61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M60 116V48M60 98Q34 98 28 76Q54 74 60 98ZM60 88Q84 86 92 66Q66 64 60 88Z" fill="#7fbf8e"/>
+            <g class="bloom" fill="#f3a28f"><circle cx="60" cy="22" r="15"/><circle cx="79" cy="36" r="15"/><circle cx="72" cy="58" r="15"/><circle cx="48" cy="58" r="15"/><circle cx="41" cy="36" r="15"/><circle cx="60" cy="42" r="11" fill="#f7eee3"/></g>
+            <path d="M26 116H94L86 162H34Z" fill="#D84727"/><path d="M20 106H100V120H20Z" fill="#D84727"/>
+          </svg></span><span class="desk-label">Gratitude Garden</span></a>
+      </div>
+    </section>
 <footer>
     <div class="footer-container">
       <div class="footer-contacts">
@@ -264,7 +325,7 @@
               }, 2000);
             }
           </script>
-          <li><strong>Instagram</strong>: <a href="https://www.instagram.com/kenisha_g.w/" target="_blank">@kenisha.g_w</a></li>
+          <li><strong>Instagram</strong>: <a href="https://www.instagram.com/kenishagabriella/" target="_blank">@kenishagabriella</a></li>
           <li><strong>TikTok</strong>: <a href="https://www.tiktok.com/@kenoijam" target="_blank">@kenoijam</a></li>
           <li><strong>YouTube</strong>: <a href="https://youtube.com/@kenoijam?si=weQgr9ZJpMn4n5aB" target="_blank">@kenoijam</a></li>
         </ul>
@@ -282,9 +343,16 @@
     </div>
 
     <div class="footer-copyright">
-      <p>Copyright © 2025 <strong>Kenisha</strong>. All Rights Reserved.</p>
+      <p>Copyright © 2026 <strong>Kenisha</strong>. All Rights Reserved.</p>
     </div>
   </footer>
+
+  <!-- Interactive Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.3.27/dist/lenis.min.js"></script>
+  <script src="play.js"></script>
+  <script src="interactions.js"></script>
 </div>
 </body>
 </html>

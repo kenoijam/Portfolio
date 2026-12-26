@@ -491,6 +491,22 @@ nav a {
         background-color: #f7eee3;
 }
 
+/* Project card in grid */
+.content .project-card {
+  width: 240px;
+  height: 280px;
+  align-self: start;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.content .project-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .calender{
     background-color: #084c61;
     color: #f7eee3;  

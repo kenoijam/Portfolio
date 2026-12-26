@@ -3,19 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Kenisha's Portfolio</title>
+  <title>State of Affairs | Kenisha Gabriella</title>
+  <meta name="description" content="“State of affairs” is a 20 minute movie that my teammates and I made during my senior year. It’s a light weight high-school romcom about a girl named Isla and a boy named Andrew, who are coming to understand each other’s state of affairs.">
+  <link rel="icon" type="image/png" href="IMAGES/ICON.png">
   <link rel="stylesheet" href="SOA1.css"/>
+  <link rel="stylesheet" href="animations.css"/>
+  <link rel="stylesheet" href="play.css"/>
 </head>
 
 <body>
+<a class="skip" href="#main">Skip to content</a>
   <header>
       <nav class="navbar">
-      <div class="logo"><a href="index.html"><img src="IMAGES/LOGO.png" style="width:128px;height:128px;" ></a></div>
-        <div class="burger" onclick="toggleMenu()">
-          <div class="bar"></div>
-          <div class="bar"></div>
-          <div class="bar"></div>
-        </div>
+      <div class="logo"><a href="index.html"><img src="IMAGES/LOGO.png" class="logo-img" alt="Kenisha, home"></a></div>
+        <button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks" onclick="toggleMenu()"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
 
   <!-- Navigation Links -->
       <ul class="nav-links" id="navLinks">
@@ -33,48 +34,24 @@
 </script>
   </header>
 
-  <a href="artsandmedia.html" class="back-button" title="Back to More Projects">
-    &#8592;
-  </a>
-
-  <section class="artsandmedia">
-    <div class="title-page">
-      <div class="title-content-horizontal">
-        <div class="qrcode">
-          <a href="https://youtu.be/CmwwsQtNrLc?si=XqghjfeU1WOQEnRO" target="_blank">
-            <img src="QRCODES/STATE OF AFFAIRS.png"></a>
-        </div>
-        <div class="title-text">
-          <h2 class="content-title">State of</h2>
-          <h2 class="content-title sub">Affairs</h2>
-        </div>
-      </div>
+<main id="main">
+  <article class="case">
+    <div class="case-text">
+      <a class="case-back" href="artsandmedia.html"><span aria-hidden="true">←</span> All projects</a>
+      <h1>State of <em>Affairs</em></h1>
+      <p class="case-synopsis">“State of affairs” is a 20 minute movie that my teammates and I made during my senior year. It’s a light weight high-school romcom about a girl named Isla and a boy named Andrew, who are coming to understand each other’s state of affairs.</p>
+      <dl class="case-facts">
+        <div><dt>My job</dt><dd>Storywriter<br>Director<br>Editor</dd></div>
+        <div><dt>When</dt><dd>August 2022 – May 2023</dd></div>
+      </dl>
+      <a class="play-btn case-link" href="https://youtu.be/CmwwsQtNrLc?si=XqghjfeU1WOQEnRO" target="_blank" rel="noopener">Watch on YouTube</a>
     </div>
-  <div class="content-section">
-    <div class="content-block">
-        <h2 class="h2"><span class="underline">Synopsis</span></h2>
-        <p>“State of affairs” is a 20 minute movie that my teammates and I
-          made during my senior year.<br>
-          It’s a light weight high-school romcom about
-          a girl named Isla and a boy named Andrew,<br>
-          who are coming to understand each other’s state of affairs.</p>
-      </div>
-    </div>
-      <div class="job-block">
-        <h2 class="h2">My<span class="circle">Job</span></h2>
-        <p>Storywriter<br>
-          Director<br>
-          Editor
-        </p>
-      </div>
-    </div>
-
-    <div class="calender">
-      <p>August 2022 - May 2023</p>
-  </div>
-
-
-  </section>
+    <button type="button" class="case-art" data-full="WEB/ARTSANDMEDIA/STATE OF AFFAIRS-06 LARGE.jpg" aria-label="See the State of Affairs artwork bigger">
+      <img src="WEB/ARTSANDMEDIA/STATE OF AFFAIRS-06 LARGE.jpg" alt="Collage of my work for State of Affairs">
+      <span class="case-zoom">Click to zoom in</span>
+    </button>
+  </article>
+</main>
 
 <footer>
     <div class="footer-container">
@@ -151,7 +128,7 @@
               }, 2000);
             }
           </script>
-          <li><strong>Instagram</strong>: <a href="https://www.instagram.com/kenisha_g.w/" target="_blank">@kenisha.g_w</a></li>
+          <li><strong>Instagram</strong>: <a href="https://www.instagram.com/kenishagabriella/" target="_blank">@kenishagabriella</a></li>
           <li><strong>TikTok</strong>: <a href="https://www.tiktok.com/@kenoijam" target="_blank">@kenoijam</a></li>
           <li><strong>YouTube</strong>: <a href="https://youtube.com/@kenoijam?si=weQgr9ZJpMn4n5aB" target="_blank">@kenoijam</a></li>
         </ul>
@@ -169,10 +146,17 @@
     </div>
 
     <div class="footer-copyright">
-      <p>Copyright © 2025 <strong>Kenisha</strong>. All Rights Reserved.</p>
+      <p>Copyright © 2026 <strong>Kenisha</strong>. All Rights Reserved.</p>
     </div>
   </footer>
 </div>
+
+  <!-- Interactive Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.3.27/dist/lenis.min.js"></script>
+  <script src="play.js"></script>
+  <script src="interactions.js"></script>
 </body>
 </html>
 </div>

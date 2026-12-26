@@ -1,0 +1,283 @@
+/* ========================================
+   ANIMATIONS.CSS — Shared Interactive Styles
+   Inspired by jld2nd.dev
+   ======================================== */
+
+/* ---- Cursor: the sparkle. Teal, orange on links, smaller while pressed ---- */
+@media (hover: hover) and (pointer: fine) {
+  html { cursor: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2232%22 height=%2232%22 viewBox=%220 0 32 32%22%3E%3Cpath transform=%22translate%2816 16%29 rotate%280%29 scale%280.95%29%22 d=%22M0 -13Q2.2 -2.2 13 0Q2.2 2.2 0 13Q-2.2 2.2 -13 0Q-2.2 -2.2 0 -13Z%22 fill=%22%23084c61%22 stroke=%22%23f7eee3%22 stroke-width=%224%22 stroke-linejoin=%22round%22 paint-order=%22stroke%22/%3E%3C/svg%3E") 16 16, auto; }
+  html:active { cursor: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2232%22 height=%2232%22 viewBox=%220 0 32 32%22%3E%3Cpath transform=%22translate%2816 16%29 rotate%280%29 scale%280.65%29%22 d=%22M0 -13Q2.2 -2.2 13 0Q2.2 2.2 0 13Q-2.2 2.2 -13 0Q-2.2 -2.2 0 -13Z%22 fill=%22%23084c61%22 stroke=%22%23f7eee3%22 stroke-width=%224%22 stroke-linejoin=%22round%22 paint-order=%22stroke%22/%3E%3C/svg%3E") 16 16, auto; }
+  :is(a, button, #email, .burger, [data-cursor]):not(.desk-item) { cursor: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2232%22 height=%2232%22 viewBox=%220 0 32 32%22%3E%3Cpath transform=%22translate%2816 16%29 rotate%280%29 scale%281.08%29%22 d=%22M0 -13Q2.2 -2.2 13 0Q2.2 2.2 0 13Q-2.2 2.2 -13 0Q-2.2 -2.2 0 -13Z%22 fill=%22%23D84727%22 stroke=%22%23f7eee3%22 stroke-width=%224%22 stroke-linejoin=%22round%22 paint-order=%22stroke%22/%3E%3C/svg%3E") 16 16, pointer !important; }
+  :is(a, button, #email, .burger, [data-cursor]):not(.desk-item):active { cursor: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2232%22 height=%2232%22 viewBox=%220 0 32 32%22%3E%3Cpath transform=%22translate%2816 16%29 rotate%2845%29 scale%280.7%29%22 d=%22M0 -13Q2.2 -2.2 13 0Q2.2 2.2 0 13Q-2.2 2.2 -13 0Q-2.2 -2.2 0 -13Z%22 fill=%22%23D84727%22 stroke=%22%23f7eee3%22 stroke-width=%224%22 stroke-linejoin=%22round%22 paint-order=%22stroke%22/%3E%3C/svg%3E") 16 16, pointer !important; }
+}
+
+/* ---- Scrolling Marquee ---- */
+.marquee-section {
+  overflow: hidden;
+  background-color: #084c61;
+  padding: 14px 0;
+  white-space: nowrap;
+  position: relative;
+}
+
+.marquee-track {
+  display: inline-flex;
+  animation: marqueeScroll 25s linear infinite;
+  will-change: transform;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.marquee-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 2.5rem;
+  padding-right: 2.5rem;
+  color: #f7eee3;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+.marquee-content .marquee-star {
+  color: #D84727;
+  font-size: 16px;
+}
+
+@keyframes marqueeScroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ---- Nav Link Hover Underline ---- */
+.nav-links li a {
+  position: relative;
+}
+
+.nav-links li a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #D84727;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.nav-links li a:hover::after {
+  transform: scaleX(1);
+}
+
+.nav-links li a.active::after {
+  transform: scaleX(0) !important;
+}
+
+/* ---- Project Card Overlay (Arts & Media) ---- */
+.project-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  display: block;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 76, 97, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+  backdrop-filter: blur(2px);
+}
+
+.project-card:hover .project-card-overlay {
+  opacity: 1;
+}
+
+.project-card:hover {
+  box-shadow: 0 15px 40px rgba(8, 76, 97, 0.2);
+}
+
+.project-card-overlay span {
+  color: #f7eee3;
+  font-family: 'MauritiusCondensed', serif;
+  font-size: 22px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  transform: translateY(12px);
+  transition: transform 0.4s cubic-bezier(0.33, 1, 0.68, 1);
+}
+
+.project-card:hover .project-card-overlay span {
+  transform: translateY(0);
+}
+
+/* ---- Lightbox ---- */
+.lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.92);
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.45s cubic-bezier(0.33, 1, 0.68, 1);
+  cursor: zoom-out;
+}
+
+.lightbox-overlay.active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.lightbox-overlay img {
+  max-width: 90vw;
+  max-height: 88vh;
+  object-fit: contain;
+  border-radius: 6px;
+  transform: scale(0.85);
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.lightbox-overlay.active img {
+  transform: scale(1);
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 25px;
+  right: 30px;
+  font-size: 28px;
+  color: white;
+  background: rgba(255,255,255,0.08);
+  border: none;
+  cursor: pointer;
+  font-family: Arial, sans-serif;
+  z-index: 10001;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.3s;
+  line-height: 1;
+}
+
+.lightbox-close:hover {
+  background-color: rgba(255,255,255,0.18);
+}
+
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 36px;
+  color: rgba(255,255,255,0.7);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 20px;
+  z-index: 10001;
+  transition: color 0.3s, transform 0.3s;
+  font-family: Arial, sans-serif;
+}
+
+.lightbox-nav:hover {
+  color: white;
+}
+
+.lightbox-prev { left: 15px; }
+.lightbox-next { right: 15px; }
+
+/* ---- Software Icon Bounce ---- */
+.software-icon img {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.software-icon:is(:hover, :focus) img {
+  transform: translateY(-6px) scale(1.1);
+}
+
+/* ---- Magnetic Hover ---- */
+.magnetic-link {
+  display: inline-block;
+  transition: transform 0.35s cubic-bezier(0.33, 1, 0.68, 1);
+}
+
+/* ---- Footer Shimmer ---- */
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.shimmer-text {
+  background: linear-gradient(
+    90deg,
+    #D4F8F8 0%,
+    #ffffff 45%,
+    #D4F8F8 55%,
+    #D4F8F8 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 5s linear infinite;
+}
+
+/* ---- Lenis Smooth Scroll Compat ---- */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+/* ---- Photo Card Hover (Hello Section) ---- */
+.photo-card {
+  transition: transform 0.6s cubic-bezier(0.33, 1, 0.68, 1);
+}
+
+.photo-card:hover {
+  transform: scale(1.03);
+}
+
+/* ---- Info Section Hover Glow ---- */
+.info-section {
+  transition: background-color 0.3s ease, padding-left 0.3s ease;
+  border-radius: 6px;
+  padding: 8px;
+  margin: -8px;
+  margin-bottom: 1rem;
+}
+
+.info-section:hover {
+  background-color: rgba(8, 76, 97, 0.05);
+  padding-left: 14px;
+}

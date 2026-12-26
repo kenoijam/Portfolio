@@ -3,19 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Kenisha's Portfolio</title>
+  <title>SU Awarding 2025 | Kenisha Gabriella</title>
+  <meta name="description" content="I was chosen to be the head of the creative team for SU Awarding 2025. It’s an internal event that awards the best organizations, events, and student clubs. I designed the overall guideline, a lot of the printed items for the venue decor, and most of the feed as well.">
+  <link rel="icon" type="image/png" href="IMAGES/ICON.png">
   <link rel="stylesheet" href="SUAW.css"/>
+  <link rel="stylesheet" href="animations.css"/>
+  <link rel="stylesheet" href="play.css"/>
 </head>
 
 <body>
+<a class="skip" href="#main">Skip to content</a>
   <header>
       <nav class="navbar">
-      <div class="logo"><a href="index.html"><img src="IMAGES/LOGO.png" style="width:128px;height:128px;" ></a></div>
-        <div class="burger" onclick="toggleMenu()">
-          <div class="bar"></div>
-          <div class="bar"></div>
-          <div class="bar"></div>
-        </div>
+      <div class="logo"><a href="index.html"><img src="IMAGES/LOGO.png" class="logo-img" alt="Kenisha, home"></a></div>
+        <button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks" onclick="toggleMenu()"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
 
   <!-- Navigation Links -->
       <ul class="nav-links" id="navLinks">
@@ -33,43 +34,24 @@
 </script>
   </header>
 
-  <a href="artsandmedia.html" class="back-button" title="Back to More Projects">
-    &#8592;
-  </a>
-
-  <section class="artsandmedia">
-    <div class="title-page">
-      <div class="title-content-horizontal">
-        <div class="qrcode">
-          <a href="https://www.instagram.com/su.awarding?igsh=MXN4ZnYzaGZjNXhneA==" target="_blank">
-            <img src="QRCODES/SUAW.png"></a>
-        </div>
-        <div class="title-text">
-          <h2 class="content-title">SU Awarding</h2>
-          <h2 class="content-title sub">2025</h2>
-        </div>
-      </div>
+<main id="main">
+  <article class="case">
+    <div class="case-text">
+      <a class="case-back" href="artsandmedia.html"><span aria-hidden="true">←</span> All projects</a>
+      <h1>SU Awarding <em>2025</em></h1>
+      <p class="case-synopsis">I was chosen to be the head of the creative team for SU Awarding 2025. It’s an internal event that awards the best organizations, events, and student clubs. I designed the overall guideline, a lot of the printed items for the venue decor, and most of the feed as well.</p>
+      <dl class="case-facts">
+        <div><dt>My job</dt><dd>Head of the Creative Team</dd></div>
+        <div><dt>When</dt><dd>December 2024 – May 2025</dd></div>
+      </dl>
+      <a class="play-btn case-link" href="https://www.instagram.com/su.awarding?igsh=MXN4ZnYzaGZjNXhneA==" target="_blank" rel="noopener">See it on Instagram</a>
     </div>
-  <div class="content-section">
-    <div class="content-block">
-        <h2 class="h2"><span class="underline">Synopsis</span></h2>
-        <p>I was chosen to be the head of the creative team for SU Awarding 2025.<br>
-          It’s an internal event that awards the best organizations, events, and student clubs.<br>
-          I designed the overall guideline, a lot of the printed items for the venue decor, and most of the feed as well.</p>
-      </div>
-    </div>
-      <div class="job-block">
-        <h2 class="h2">My<span class="circle">Job</span></h2>
-        <p>Head of the Creative Team</p>
-      </div>
-    </div>
-
-    <div class="calender">
-      <p>December 2024 - May 2025</p>
-  </div>
-
-
-  </section>
+    <button type="button" class="case-art" data-full="WEB/ARTSANDMEDIA/SUAW LARGE.jpg" aria-label="See the SU Awarding 2025 artwork bigger">
+      <img src="WEB/ARTSANDMEDIA/SUAW LARGE.jpg" alt="Collage of my work for SU Awarding 2025">
+      <span class="case-zoom">Click to zoom in</span>
+    </button>
+  </article>
+</main>
 
 <footer>
     <div class="footer-container">
@@ -146,7 +128,7 @@
               }, 2000);
             }
           </script>
-          <li><strong>Instagram</strong>: <a href="https://www.instagram.com/kenisha_g.w/" target="_blank">@kenisha.g_w</a></li>
+          <li><strong>Instagram</strong>: <a href="https://www.instagram.com/kenishagabriella/" target="_blank">@kenishagabriella</a></li>
           <li><strong>TikTok</strong>: <a href="https://www.tiktok.com/@kenoijam" target="_blank">@kenoijam</a></li>
           <li><strong>YouTube</strong>: <a href="https://youtube.com/@kenoijam?si=weQgr9ZJpMn4n5aB" target="_blank">@kenoijam</a></li>
         </ul>
@@ -164,10 +146,17 @@
     </div>
 
     <div class="footer-copyright">
-      <p>Copyright © 2025 <strong>Kenisha</strong>. All Rights Reserved.</p>
+      <p>Copyright © 2026 <strong>Kenisha</strong>. All Rights Reserved.</p>
     </div>
   </footer>
 </div>
+
+  <!-- Interactive Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.3.27/dist/lenis.min.js"></script>
+  <script src="play.js"></script>
+  <script src="interactions.js"></script>
 </body>
 </html>
 </div>

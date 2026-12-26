@@ -3,19 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Kenisha's Portfolio</title>
+  <title>Arts and Media | Kenisha Gabriella</title>
+  <meta name="description" content="Graphic design, motion graphics, film, UI/UX and web projects by Kenisha Gabriella.">
+  <link rel="icon" type="image/png" href="IMAGES/ICON.png">
   <link rel="stylesheet" href="artsandmedia.css"/>
+  <link rel="stylesheet" href="animations.css"/>
+  <link rel="stylesheet" href="play.css"/>
 </head>
 
 <body>
+<a class="skip" href="#main">Skip to content</a>
+
   <header>
       <nav class="navbar">
-      <div class="logo"><a href="index.html"><img src="IMAGES/LOGO.png" style="width:128px;height:128px;" ></a></div>
-        <div class="burger" onclick="toggleMenu()">
-          <div class="bar"></div>
-          <div class="bar"></div>
-          <div class="bar"></div>
-        </div>
+      <div class="logo"><a href="index.html"><img src="IMAGES/LOGO.png" class="logo-img" alt="Kenisha, home"></a></div>
+        <button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks" onclick="toggleMenu()"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
 
   <!-- Navigation Links -->
       <ul class="nav-links" id="navLinks">
@@ -33,40 +35,76 @@
 </script>
   
   </header>
+  <section class="page-head" id="main">
+    <div class="page-title">
+      <div class="page-sticker"><span class="desk-art" style="view-transition-name:sticker-arts"><svg viewBox="0 0 220 170" stroke="#084c61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M12 22Q60 8 110 24Q160 8 208 22V156Q160 142 110 158Q60 142 12 156Z" fill="#fff"/>
+            <path d="M110 24V158" stroke-width="3"/>
+            <path d="M32 76Q46 62 60 76M70 76Q84 62 98 76M38 94Q65 118 92 94" fill="none" stroke="#D84727"/>
+            <path d="M128 58Q160 46 192 56M128 80Q160 68 192 78M128 102Q148 94 164 98" fill="none" stroke="#9fd8d6"/>
+            <g class="pencil"><path d="M166 100L174 84L214 28L228 38L188 94Z" fill="#D84727"/><path d="M166 100L174 84L188 94Z" fill="#f7eee3"/><path d="M206 39L220 49" stroke-width="3"/></g>
+          </svg></span></div>
+      <h1><span>Arts and</span> <em>Media</em></h1>
+    </div>
+    <p>Click a project to read about it</p>
+    <div class="arts-tools">
+            <button type="button" class="play-btn pick-btn">Pick one for me</button>
+            <button type="button" class="play-btn ghost view-btn">See as a list</button>
+          </div>
+  </section>
   <section class="artsandmedia">
     <div class="content">
 
       <section class="content-section">
-        <div class="content-header">
-          <h2 class="content-title">Creative</h2>
-          <h2 class="content-title sub">Projects</h2>
-          <p class="content-subtitle">Click on the project to find their descriptions!</p>
-        </div>
 
-      <a href="SOA1.html"><img src="ARTSANDMEDIA/STATE OF AFFAIRS-06.png"></a>
-      <a href="SOA2.html"><img src="ARTSANDMEDIA/STATE OF AFFAIRS-07.png"></a>
-      <a href="COOLDOWN.html"><img src="ARTSANDMEDIA/COOLDOWN.png"></a>
-      <a href="SUAW.html"><img src="ARTSANDMEDIA/SUAW.png"></a>
-      <a href="SUWOW.html"><img src="ARTSANDMEDIA/SUWOW.png"></a>
-      <a href="FETO.html"><img src="ARTSANDMEDIA/FETO.png"></a>
-      <a href="NSO.html"><img src="ARTSANDMEDIA/NSO.png"></a>
-      <a href="EDUQUIP.html"><img src="ARTSANDMEDIA/EDUQUIP.png"></a>
-      <a href="PHOTO.html"><img src="ARTSANDMEDIA/PHOTOGRAPHY.png"></a>
-      <a href="UNI.html"><img src="ARTSANDMEDIA/UNIVERSITYASSIGNMENTS.png"></a>
-      <a href="CACTUS.html"><img src="ARTSANDMEDIA/CACTUS.png"></a>
-      <a href="TONE.html"><img src="ARTSANDMEDIA/TONE.png"></a>
-      <a href="JB3.html"><img src="ARTSANDMEDIA/JB3.png"></a>
-      <a href="JCSDF.html"><img src="ARTSANDMEDIA/JCSDF.png"></a>
-      <a href="JEMBATANSUARA.html"><img src="ARTSANDMEDIA/JEMBATANSUARA.png"></a>
-      <a href="HORTUS.html"><img src="ARTSANDMEDIA/HORTUS.png"></a>
-      <a href="LENE.html"><img src="ARTSANDMEDIA/LENE.png"></a>
-      <a href="GARUDA.html"><img src="ARTSANDMEDIA/GARUDA.png"></a>
+      <a href="SOA1.html" class="project-card" data-cursor="View"><img src="WEB/ARTSANDMEDIA/STATE OF AFFAIRS-06.jpg" alt="State of Affairs" loading="lazy"><div class="project-card-overlay"><span>VIEW PROJECT</span></div></a>
+      <a href="SOA2.html" class="project-card" data-cursor="View"><img src="WEB/ARTSANDMEDIA/STATE OF AFFAIRS-07.jpg" alt="State of Affairs Promotion" loading="lazy"><div class="project-card-overlay"><span>VIEW PROJECT</span></div></a>
+      <a href="COOLDOWN.html" class="project-card" data-cursor="View"><img src="WEB/ARTSANDMEDIA/COOLDOWN.jpg" alt="Cooldown Podcast" loading="lazy"><div class="project-card-overlay"><span>VIEW PROJECT</span></div></a>
+      <a href="SUAW.html" class="project-card" data-cursor="View"><img src="WEB/ARTSANDMEDIA/SUAW.jpg" alt="SU Awarding 2025" loading="lazy"><div class="project-card-overlay"><span>VIEW PROJECT</span></div></a>
+      <a href="SUWOW.html" class="project-card" data-cursor="View"><img src="WEB/ARTSANDMEDIA/SUWOW.jpg" alt="SUWOW 2025" loading="lazy"><div class="project-card-overlay"><span>VIEW PROJECT</span></div></a>
+      <a href="FETO.html" class="project-card" data-cursor="View"><img src="WEB/ARTSANDMEDIA/FETO.jpg" alt="FETO 2024" loading="lazy"><div class="project-card-overlay"><span>VIEW PROJECT</span></div></a>
+      <a href="EDUQUIP.html" class="project-card" data-cursor="View"><img src="WEB/ARTSANDMEDIA/EDUQUIP.jpg" alt="Eduquip Internship" loading="lazy"><div class="project-card-overlay"><span>VIEW PROJECT</span></div></a>
+      <a href="UNI.html" class="project-card" data-cursor="View"><img src="WEB/ARTSANDMEDIA/UNIVERSITYASSIGNMENTS.jpg" alt="University Class Assignments" loading="lazy"><div class="project-card-overlay"><span>VIEW PROJECT</span></div></a>
+      <a href="CACTUS.html" class="project-card" data-cursor="View"><img src="WEB/ARTSANDMEDIA/CACTUS.jpg" alt="Cactus Community" loading="lazy"><div class="project-card-overlay"><span>VIEW PROJECT</span></div></a>
+      <a href="JB3.html" class="project-card" data-cursor="View"><img src="WEB/ARTSANDMEDIA/JB3.jpg" alt="JB3 Church Design" loading="lazy"><div class="project-card-overlay"><span>VIEW PROJECT</span></div></a>
+      <a href="JCSDF.html" class="project-card" data-cursor="View"><img src="WEB/ARTSANDMEDIA/JCSDF.jpg" alt="JCSDF Motion Graphics" loading="lazy"><div class="project-card-overlay"><span>VIEW PROJECT</span></div></a>
+      <a href="JEMBATANSUARA.html" class="project-card" data-cursor="View"><img src="WEB/ARTSANDMEDIA/JEMBATANSUARA.jpg" alt="Projection Mapping" loading="lazy"><div class="project-card-overlay"><span>VIEW PROJECT</span></div></a>
+      <a href="GARDEN.html" class="project-card" data-cursor="View"><img src="WEB/ARTSANDMEDIA/GARDEN.jpg" alt="Gratitude Garden" loading="lazy"><div class="project-card-overlay"><span>VIEW PROJECT</span></div></a>
+      <a href="HORTUS.html" class="project-card" data-cursor="View"><img src="WEB/ARTSANDMEDIA/HORTUS.jpg" alt="Hortus UI/UX" loading="lazy"><div class="project-card-overlay"><span>VIEW PROJECT</span></div></a>
+      <a href="LENE.html" class="project-card" data-cursor="View"><img src="WEB/ARTSANDMEDIA/LENE.jpg" alt="Lenechels YouTube" loading="lazy"><div class="project-card-overlay"><span>VIEW PROJECT</span></div></a>
+      <a href="GARUDA.html" class="project-card" data-cursor="View"><img src="WEB/ARTSANDMEDIA/GARUDA.jpg" alt="Garuda Reels" loading="lazy"><div class="project-card-overlay"><span>VIEW PROJECT</span></div></a>
     </div>
 
 
     </section>
 </body>
 
+    <!-- The desk again, minus this page's object -->
+    <section class="dock">
+      <h2>Where<span class="circle">next?</span></h2>
+      <div class="dock-mat">
+        <a class="dock-item" href="content.html"><span class="desk-art"><svg viewBox="0 0 170 150" stroke="#084c61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <rect x="12" y="50" width="146" height="92" rx="6" fill="#cbebea"/>
+            <path d="M12 74H158M62 74V142M110 74V142" stroke-width="3"/>
+            <path d="M76 96L98 108L76 120Z" fill="#D84727"/>
+            <g class="clap-arm"><rect x="12" y="26" width="146" height="22" rx="4" fill="#f7eee3"/>
+            <path d="M34 26L22 48H44L56 26ZM78 26L66 48H88L100 26ZM122 26L110 48H132L144 26Z" fill="#084c61" stroke="none"/></g>
+          </svg></span><span class="desk-label">Content</span></a>
+        <a class="dock-item" href="modeling.html"><span class="desk-art"><span class="polaroid"><span class="polaroid-tape"></span><img src="IMAGES/PROFILE 2.jpg" alt="" draggable="false"></span></span><span class="desk-label">Modeling</span></a>
+        <a class="dock-item" href="index.html#message"><span class="desk-art"><svg viewBox="0 0 160 116" stroke="#084c61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <rect x="8" y="22" width="144" height="86" rx="5" fill="#9fd8d6"/>
+            <path class="env-back" d="M10 22H150L80 -26Z" fill="#9fd8d6"/>
+            <g class="env-letter"><rect x="24" y="30" width="112" height="75" fill="#fff"/><path d="M40 46H104M40 58H118" stroke-width="3" stroke="#D84727"/></g>
+            <path d="M8 26V104Q8 108 12 108H148Q152 108 152 104V26L80 78Z" fill="#cbebea"/>
+            <path class="env-flap" d="M10 22H150L80 76Z" fill="#cbebea"/>
+          </svg></span><span class="desk-label">Leave me a note</span></a>
+        <a class="dock-item" href="https://kenoijam.github.io/Gratitude-Garden/v2/index.html" target="_blank" rel="noopener"><span class="desk-art"><svg viewBox="0 0 120 170" stroke="#084c61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M60 116V48M60 98Q34 98 28 76Q54 74 60 98ZM60 88Q84 86 92 66Q66 64 60 88Z" fill="#7fbf8e"/>
+            <g class="bloom" fill="#f3a28f"><circle cx="60" cy="22" r="15"/><circle cx="79" cy="36" r="15"/><circle cx="72" cy="58" r="15"/><circle cx="48" cy="58" r="15"/><circle cx="41" cy="36" r="15"/><circle cx="60" cy="42" r="11" fill="#f7eee3"/></g>
+            <path d="M26 116H94L86 162H34Z" fill="#D84727"/><path d="M20 106H100V120H20Z" fill="#D84727"/>
+          </svg></span><span class="desk-label">Gratitude Garden</span></a>
+      </div>
+    </section>
 <footer>
     <div class="footer-container">
       <div class="footer-contacts">
@@ -142,7 +180,7 @@
               }, 2000);
             }
           </script>
-          <li><strong>Instagram</strong>: <a href="https://www.instagram.com/kenisha_g.w/" target="_blank">@kenisha.g_w</a></li>
+          <li><strong>Instagram</strong>: <a href="https://www.instagram.com/kenishagabriella/" target="_blank">@kenishagabriella</a></li>
           <li><strong>TikTok</strong>: <a href="https://www.tiktok.com/@kenoijam" target="_blank">@kenoijam</a></li>
           <li><strong>YouTube</strong>: <a href="https://youtube.com/@kenoijam?si=weQgr9ZJpMn4n5aB" target="_blank">@kenoijam</a></li>
         </ul>
@@ -160,9 +198,16 @@
     </div>
 
     <div class="footer-copyright">
-      <p>Copyright © 2025 <strong>Kenisha</strong>. All Rights Reserved.</p>
+      <p>Copyright © 2026 <strong>Kenisha</strong>. All Rights Reserved.</p>
     </div>
   </footer>
+
+  <!-- Interactive Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.3.27/dist/lenis.min.js"></script>
+  <script src="play.js"></script>
+  <script src="interactions.js"></script>
 </div>
 </body>
 </html>

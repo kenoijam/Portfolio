@@ -3,8 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Kenisha's Portfolio - Content</title>
+  <title>Content | Kenisha Gabriella</title>
+  <meta name="description" content="Shows, videos and Shorts I film, edit and upload, including On a Budget and Today’s Thankfulness.">
+  <link rel="icon" type="image/png" href="IMAGES/ICON.png">
   <link rel="stylesheet" href="content.css" />
+  <link rel="stylesheet" href="animations.css"/>
+  <link rel="stylesheet" href="play.css"/>
 
   <script>
     function toggleMenu() {
@@ -14,18 +18,16 @@
 </head>
 
 <body>
+<a class="skip" href="#main">Skip to content</a>
+
   <header>
     <nav class="navbar">
       <div class="logo">
         <a href="index.html">
-          <img src="IMAGES/LOGO.png" style="width:128px;height:128px;" alt="Logo">
+          <img src="IMAGES/LOGO.png" class="logo-img" alt="Kenisha, home">
         </a>
       </div>
-      <div class="burger" onclick="toggleMenu()">
-        <div class="bar"></div>
-        <div class="bar"></div>
-        <div class="bar"></div>
-      </div>
+      <button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks" onclick="toggleMenu()"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
 
       <ul class="nav-links" id="navLinks">
         <li><a href="index.html">HOME</a></li>
@@ -36,9 +38,28 @@
     </nav>
   </header>
 
-  <main>
+  <main id="main">
+  <section class="page-head">
+    <div class="page-title">
+      <div class="page-sticker"><span class="desk-art" style="view-transition-name:sticker-content"><svg viewBox="0 0 170 150" stroke="#084c61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <rect x="12" y="50" width="146" height="92" rx="6" fill="#cbebea"/>
+            <path d="M12 74H158M62 74V142M110 74V142" stroke-width="3"/>
+            <path d="M76 96L98 108L76 120Z" fill="#D84727"/>
+            <g class="clap-arm"><rect x="12" y="26" width="146" height="22" rx="4" fill="#f7eee3"/>
+            <path d="M34 26L22 48H44L56 26ZM78 26L66 48H88L100 26ZM122 26L110 48H132L144 26Z" fill="#084c61" stroke="none"/></g>
+          </svg></span></div>
+      <h1><em>Content</em></h1>
+    </div>
+    <p>Everything I film, edit and upload</p>
+    <nav class="deal deal-shows" aria-label="On this page">
+      <a class="deal-card" href="#on-a-budget"><span class="deal-pic"><span class="polaroid-tape"></span><img src="https://i.ytimg.com/vi/r2VkySD4H8Y/maxresdefault.jpg" alt=""></span><span class="desk-label">On a Budget</span></a>
+      <a class="deal-card" href="#todays-thankfulness"><span class="deal-pic trio"><span class="polaroid-tape"></span><img src="WEB/TT-THUMBNAILS/TODAY'S THANKFULNESS THUMBNAIL.jpg" alt=""><img src="WEB/TT-THUMBNAILS/TODAY'S THANKFULNESS THUMBNAIL 1.jpg" alt=""><img src="WEB/TT-THUMBNAILS/TODAY'S THANKFULNESS THUMBNAIL 2.jpg" alt=""></span><span class="desk-label">Today’s Thankfulness</span></a>
+      <a class="deal-card" href="#youtube"><span class="deal-pic"><span class="polaroid-tape"></span><img src="WEB/YT-THUMBNAILS/KENOIJAM THUMBNAIL 2.jpg" alt=""></span><span class="desk-label">YouTube</span></a>
+    </nav>
+  </section>
+
     <!-- ON A BUDGET -->
-    <section class="content-section thankfulness-section">
+    <section id="on-a-budget" class="content-section thankfulness-section">
       <div class="content-header">
         <h2 class="content-title">On a</h2>
         <h2 class="content-title sub">Budget</h2>
@@ -82,6 +103,11 @@
         <div class="platform-column">
           <li class="platform-item">YOUTUBE</li>
           <li class="platform-item-2">
+            <a href="https://www.youtube.com/@onabudgetstudio" target="_blank">
+              <strong>@onabudgetstudio</strong>
+            </a>
+          </li>
+          <li class="platform-item-2">
             <a href="https://youtube.com/@kenoijam?si=weQgr9ZJpMn4n5aB" target="_blank">
               <strong>@kenoijam</strong>
             </a>
@@ -95,95 +121,58 @@
 
         <div class="thumb-grid1">
           <div class="video-hover1">
-            <img src="YT-THUMBNAILS/OAB TRAILER.jpg" class="preview-img1">
-            <a href="https://youtu.be/REPLACE_WITH_ON_A_BUDGET_LINK_2" target="_blank" class="click-overlay"></a>
+            <img loading="lazy" src="https://i.ytimg.com/vi/1CZQxIybj9s/maxresdefault.jpg" alt="On a Budget, Episode 1-1: Who’s on the Guest List?" class="preview-img1">
+            <a href="https://youtu.be/1CZQxIybj9s" target="_blank" class="click-overlay" aria-label="Watch Episode 1-1: Who’s on the Guest List?"></a>
           </div>
 
           <div class="video-hover1">
-            <img src="YT-THUMBNAILS/OAB PREVIEW SEASON 1.jpg" class="preview-img1">
-            <a href="https://youtu.be/DMEMXs80lik?si=tnnaUvs702fcaz0_" target="_blank" class="click-overlay"></a>
+            <img loading="lazy" src="https://i.ytimg.com/vi/xZCZLvEqw2w/maxresdefault.jpg" alt="On a Budget, Episode 2-3: Brain Brawl" class="preview-img1">
+            <a href="https://youtu.be/xZCZLvEqw2w" target="_blank" class="click-overlay" aria-label="Watch Episode 2-3: Brain Brawl"></a>
           </div>
 
           <div class="video-hover1">
-            <img src="YT-THUMBNAILS/EP 1-1.jpg" class="preview-img1">
-            <a href="https://youtu.be/2i39P82wr_c?si=KHMPLNxFNYMAJmBY" target="_blank" class="click-overlay"></a>
+            <img loading="lazy" src="https://i.ytimg.com/vi/r2VkySD4H8Y/maxresdefault.jpg" alt="On a Budget, Episode 3-3: BBBB pt.2 x Manual Math" class="preview-img1">
+            <a href="https://youtu.be/r2VkySD4H8Y" target="_blank" class="click-overlay" aria-label="Watch Episode 3-3: BBBB pt.2 x Manual Math"></a>
           </div>
 
           <div class="video-hover1">
-            <img src="YT-THUMBNAILS/EP 1-4.jpg" class="preview-img1">
-            <a href="https://youtu.be/NbY-ZPF2_7A?si=6x719EYykhNqcjsz" target="_blank" class="click-overlay"></a>
+            <img loading="lazy" src="https://i.ytimg.com/vi/US0QpxZnlO4/maxresdefault.jpg" alt="On a Budget, Episode 4-1: Quackrades" class="preview-img1">
+            <a href="https://youtu.be/US0QpxZnlO4" target="_blank" class="click-overlay" aria-label="Watch Episode 4-1: Quackrades"></a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- GRATITUDE GARDEN -->
-    <section class="content-section thankfulness-section">
-      <div class="content-header">
-        <h2 class="content-title">Gratitude</h2>
-        <h2 class="content-title sub">Garden</h2>
-        <p class="content-subtitle">INTERACTIVE DIGITAL GARDEN FOR GRATITUDE</p>
-      </div>
-
-      <div class="bar"></div>
-
-      <div class="content-block">
-        <h2 class="h2"><span class="underline">Synopsis</span></h2>
-        <p>
-          Gratitude Garden is an interactive digital garden where users can<br>
-          add their gratitude messages and watch the public garden grow.<br>
-          Each entry becomes part of the visual experience, turning gratitude<br>
-          into a space that feels positive and alive.
-        </p>
-      </div>
-
-      <div class="goal-block">
-        <h2 class="h2">My<span class="circle">Goals</span></h2>
-        <p>
-          The goal of this project is to encourage reflection and emotional<br>
-          expression through interaction. I want users to feel calm and<br>
-          connected while exploring gratitude in a creative way.
-        </p>
-      </div>
-
-      <div class="i-do-block">
-        <h2 class="h2"><span class="underline">What I do</span></h2>
-        <p>I design the visuals, build the interaction, and develop the experience by myself!</p>
-      </div>
-
-      <div class="uploaded-on">
-        <h2 class="h2-uploaded">Made using</h2>
-        <img class="arrow" src="ELEMENTS/ARROW 2.png" alt="arrow">
-      </div>
-
-      <div class="platform">
-        <div class="platform-column">
-          <li class="platform-item">p5.js</li>
-          <li class="platform-item-2">
-            <a href="https://editor.p5js.org/kenishagw/full/hD3oN5uys" target="_blank">
-              <strong>Open Gratitude Garden</strong>
-            </a>
-          </li>
         </div>
       </div>
 
       <div class="thumbnail">
-        <h2 class="h2">Explore the<span class="circle">Garden:</span></h2>
-        <p>Leave your very own gratitude flower in the garden!</p>
+        <h2 class="h2">Top<span class="circle">Shorts:</span></h2>
+        <p><strong>Click</strong> to watch the Short!</p>
 
-        <div class="garden-preview">
-          <iframe
-            src="https://editor.p5js.org/kenishagw/full/hD3oN5uys"
-            title="Gratitude Garden"
-            loading="lazy"
-          ></iframe>
+        <div class="thumb-grid">
+          <div class="video-hover">
+            <img loading="lazy" src="https://i.ytimg.com/vi/_lEgrMObSH4/oar2.jpg" alt="YouTube Short: Tebak Famous Western People Challenge, part 1" class="preview-img">
+            <a href="https://www.youtube.com/shorts/_lEgrMObSH4" target="_blank" class="click-overlay" aria-label="Watch the Short: Tebak Famous Western People Challenge, part 1"></a>
+          </div>
+
+          <div class="video-hover">
+            <img loading="lazy" src="https://i.ytimg.com/vi/NAPhb22M9HA/oar2.jpg" alt="YouTube Short: Simba, Pumba, Kol…?" class="preview-img">
+            <a href="https://www.youtube.com/shorts/NAPhb22M9HA" target="_blank" class="click-overlay" aria-label="Watch the Short: Simba, Pumba, Kol…?"></a>
+          </div>
+
+          <div class="video-hover">
+            <img loading="lazy" src="https://i.ytimg.com/vi/vOsqrM0A63A/oar2.jpg" alt="YouTube Short: From A to Zcene" class="preview-img">
+            <a href="https://www.youtube.com/shorts/vOsqrM0A63A" target="_blank" class="click-overlay" aria-label="Watch the Short: From A to Zcene"></a>
+          </div>
+
+          <div class="video-hover">
+            <img loading="lazy" src="https://i.ytimg.com/vi/1ECiPgIb4Ss/oar2.jpg" alt="YouTube Short: Naming 5 in 10 seconds" class="preview-img">
+            <a href="https://www.youtube.com/shorts/1ECiPgIb4Ss" target="_blank" class="click-overlay" aria-label="Watch the Short: Naming 5 in 10 seconds"></a>
+          </div>
         </div>
       </div>
     </section>
 
     <div class="bar"></div>
 
-    <section class="content-section thankfulness-section">
+    <section id="todays-thankfulness" class="content-section thankfulness-section">
       <div class="content-header">
         <h2 class="content-title">Today's</h2>
         <h2 class="content-title sub">Thankfulness</h2>
@@ -228,8 +217,8 @@
         <div class="platform-column">
           <li class="platform-item">INSTAGRAM REELS</li>
           <li class="platform-item-2">
-            <a href="https://www.instagram.com/kenisha_g.w/" target="_blank">
-              <strong>@kenisha_g.w</strong>
+            <a href="https://www.instagram.com/kenishagabriella/" target="_blank">
+              <strong>@kenishagabriella</strong>
             </a>
           </li>
         </div>
@@ -257,22 +246,22 @@
 
         <div class="thumb-grid">
           <div class="video-hover">
-            <img src="TT-THUMBNAILS/TODAY'S THANKFULNESS THUMBNAIL.png" class="preview-img">
+            <img loading="lazy" src="WEB/TT-THUMBNAILS/TODAY'S THANKFULNESS THUMBNAIL.jpg" class="preview-img" alt="Today’s Thankfulness episode">
             <a href="https://www.instagram.com/reel/DE67B-5TZHb/" target="_blank" class="click-overlay"></a>
           </div>
 
           <div class="video-hover">
-            <img src="TT-THUMBNAILS/TODAY'S THANKFULNESS THUMBNAIL 1.png" class="preview-img">
+            <img loading="lazy" src="WEB/TT-THUMBNAILS/TODAY'S THANKFULNESS THUMBNAIL 1.jpg" class="preview-img" alt="Today’s Thankfulness episode">
             <a href="https://www.instagram.com/reel/DFS4vyBTbW3/" target="_blank" class="click-overlay"></a>
           </div>
 
           <div class="video-hover">
-            <img src="TT-THUMBNAILS/TODAY'S THANKFULNESS THUMBNAIL 2.png" class="preview-img">
+            <img loading="lazy" src="WEB/TT-THUMBNAILS/TODAY'S THANKFULNESS THUMBNAIL 2.jpg" class="preview-img" alt="Today’s Thankfulness episode">
             <a href="https://www.instagram.com/reel/DFmPTdrT9mG/" target="_blank" class="click-overlay"></a>
           </div>
 
           <div class="video-hover">
-            <img src="TT-THUMBNAILS/TODAY'S THANKFULNESS THUMBNAIL 19.png" class="preview-img">
+            <img loading="lazy" src="WEB/TT-THUMBNAILS/TODAY'S THANKFULNESS THUMBNAIL 19.jpg" class="preview-img" alt="Today’s Thankfulness episode">
             <a href="https://www.instagram.com/reel/DKTrDWaux2K/?igsh=MTN2ZG8xYm1xM28xdg==" target="_blank" class="click-overlay"></a>
           </div>
         </div>
@@ -281,7 +270,7 @@
 
     <div class="bar"></div>
 
-    <section class="content-section thankfulness-section">
+    <section id="youtube" class="content-section thankfulness-section">
       <div class="content-header">
         <h2 class="content-title">Youtube</h2>
         <h2 class="content-title sub">Content</h2>
@@ -320,7 +309,6 @@
 
       <div class="platform">
         <div class="platform-column">
-          <li class="platform-item">kenisha_g.w</li>
           <li class="platform-item-2">
             <a href="https://youtube.com/@kenoijam?si=weQgr9ZJpMn4n5aB" target="_blank">
               <strong>@kenoijam</strong>
@@ -335,33 +323,184 @@
 
         <div class="thumb-grid1">
           <div class="video-hover1">
-            <img src="YT-THUMBNAILS/KENOIJAM THUMBNAIL.jpg" class="preview-img1">
+            <img loading="lazy" src="WEB/YT-THUMBNAILS/KENOIJAM THUMBNAIL.jpg" class="preview-img1" alt="YouTube video thumbnail">
             <a href="https://youtu.be/wMBVDmtGPUI" target="_blank" class="click-overlay"></a>
           </div>
 
           <div class="video-hover1">
-            <img src="YT-THUMBNAILS/KENOIJAM THUMBNAIL.png" class="preview-img1">
+            <img loading="lazy" src="WEB/YT-THUMBNAILS/KENOIJAM THUMBNAIL B.jpg" class="preview-img1" alt="YouTube video thumbnail">
             <a href="https://youtu.be/sgVkKjCftKg" target="_blank" class="click-overlay"></a>
           </div>
 
           <div class="video-hover1">
-            <img src="YT-THUMBNAILS/KENOIJAM THUMBNAIL 2.png" class="preview-img1">
+            <img loading="lazy" src="WEB/YT-THUMBNAILS/KENOIJAM THUMBNAIL 2.jpg" class="preview-img1" alt="Attempting to make the guys look like Kpop idols">
             <a href="https://youtu.be/bHT1uYfg2U8" target="_blank" class="click-overlay"></a>
           </div>
 
           <div class="video-hover1">
-            <img src="YT-THUMBNAILS/DDBM.png" class="preview-img1">
+            <img loading="lazy" src="WEB/YT-THUMBNAILS/DDBM.jpg" class="preview-img1" alt="YouTube video thumbnail">
             <a href="https://youtu.be/RSTEQb3QJp0?si=DMT2A5K87ImnGPLh" target="_blank" class="click-overlay"></a>
           </div>
         </div>
+      </div>
+
+      <div class="thumbnail">
+        <h2 class="h2">Top<span class="circle">Shorts:</span></h2>
+        <p><strong>Click</strong> to watch the Short!</p>
+
+        <div class="thumb-grid">
+          <div class="video-hover">
+            <img loading="lazy" src="https://i.ytimg.com/vi/Q5nOIFXLnls/oar2.jpg" alt="YouTube Short: “I’m so smart” he says" class="preview-img">
+            <a href="https://www.youtube.com/shorts/Q5nOIFXLnls" target="_blank" class="click-overlay" aria-label="Watch the Short: “I’m so smart” he says"></a>
+          </div>
+
+          <div class="video-hover">
+            <img loading="lazy" src="https://i.ytimg.com/vi/YWgWHYOPdzg/oar2.jpg" alt="YouTube Short: We love you Putu" class="preview-img">
+            <a href="https://www.youtube.com/shorts/YWgWHYOPdzg" target="_blank" class="click-overlay" aria-label="Watch the Short: We love you Putu"></a>
+          </div>
+
+          <div class="video-hover">
+            <img loading="lazy" src="https://i.ytimg.com/vi/gO_D6hHif0I/oar2.jpg" alt="YouTube Short: When the blind, deaf, and mute try to communicate" class="preview-img">
+            <a href="https://www.youtube.com/shorts/gO_D6hHif0I" target="_blank" class="click-overlay" aria-label="Watch the Short: When the blind, deaf, and mute try to communicate"></a>
+          </div>
+
+          <div class="video-hover">
+            <img loading="lazy" src="https://i.ytimg.com/vi/a9gGciyZIvo/oar2.jpg" alt="YouTube Short: Katanya sampe skrng Putu masih memanggil Nares" class="preview-img">
+            <a href="https://www.youtube.com/shorts/a9gGciyZIvo" target="_blank" class="click-overlay" aria-label="Watch the Short: Katanya sampe skrng Putu masih memanggil Nares"></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- The desk again, minus this page's object -->
+    <section class="dock">
+      <h2>Where<span class="circle">next?</span></h2>
+      <div class="dock-mat">
+        <a class="dock-item" href="artsandmedia.html"><span class="desk-art"><svg viewBox="0 0 220 170" stroke="#084c61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M12 22Q60 8 110 24Q160 8 208 22V156Q160 142 110 158Q60 142 12 156Z" fill="#fff"/>
+            <path d="M110 24V158" stroke-width="3"/>
+            <path d="M32 76Q46 62 60 76M70 76Q84 62 98 76M38 94Q65 118 92 94" fill="none" stroke="#D84727"/>
+            <path d="M128 58Q160 46 192 56M128 80Q160 68 192 78M128 102Q148 94 164 98" fill="none" stroke="#9fd8d6"/>
+            <g class="pencil"><path d="M166 100L174 84L214 28L228 38L188 94Z" fill="#D84727"/><path d="M166 100L174 84L188 94Z" fill="#f7eee3"/><path d="M206 39L220 49" stroke-width="3"/></g>
+          </svg></span><span class="desk-label">Arts and Media</span></a>
+        <a class="dock-item" href="modeling.html"><span class="desk-art"><span class="polaroid"><span class="polaroid-tape"></span><img src="IMAGES/PROFILE 2.jpg" alt="" draggable="false"></span></span><span class="desk-label">Modeling</span></a>
+        <a class="dock-item" href="index.html#message"><span class="desk-art"><svg viewBox="0 0 160 116" stroke="#084c61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <rect x="8" y="22" width="144" height="86" rx="5" fill="#9fd8d6"/>
+            <path class="env-back" d="M10 22H150L80 -26Z" fill="#9fd8d6"/>
+            <g class="env-letter"><rect x="24" y="30" width="112" height="75" fill="#fff"/><path d="M40 46H104M40 58H118" stroke-width="3" stroke="#D84727"/></g>
+            <path d="M8 26V104Q8 108 12 108H148Q152 108 152 104V26L80 78Z" fill="#cbebea"/>
+            <path class="env-flap" d="M10 22H150L80 76Z" fill="#cbebea"/>
+          </svg></span><span class="desk-label">Leave me a note</span></a>
+        <a class="dock-item" href="https://kenoijam.github.io/Gratitude-Garden/v2/index.html" target="_blank" rel="noopener"><span class="desk-art"><svg viewBox="0 0 120 170" stroke="#084c61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M60 116V48M60 98Q34 98 28 76Q54 74 60 98ZM60 88Q84 86 92 66Q66 64 60 88Z" fill="#7fbf8e"/>
+            <g class="bloom" fill="#f3a28f"><circle cx="60" cy="22" r="15"/><circle cx="79" cy="36" r="15"/><circle cx="72" cy="58" r="15"/><circle cx="48" cy="58" r="15"/><circle cx="41" cy="36" r="15"/><circle cx="60" cy="42" r="11" fill="#f7eee3"/></g>
+            <path d="M26 116H94L86 162H34Z" fill="#D84727"/><path d="M20 106H100V120H20Z" fill="#D84727"/>
+          </svg></span><span class="desk-label">Gratitude Garden</span></a>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="footer-copyright">
-      <p>Copyright © 2026 <strong>Kenisha</strong>. All Rights Reserved.</p>
-    </div>
-  </footer>
+      <div class="footer-container">
+        <div class="footer-contacts">
+          <ul class="socials">
+            <li><strong>SOCIALS</strong></li>
+            <li><strong>Email</strong>: <span id="email">kenishagabriellaw@gmail.com</span></li>
+            <div id="popup"><strong>Email copied to clipboard!</strong></div>
+          <script>
+            const email = document.getElementById("email");
+            const popup = document.getElementById("popup");
+        
+            email.addEventListener("click", function (e) {
+              const emailText = email.textContent;
+        
+              // Fallback-compatible copy logic
+              if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(emailText).then(() => {
+                  showPopup(e.pageX, e.pageY);
+                }).catch(err => {
+                  fallbackCopy(emailText, e.pageX, e.pageY);
+                });
+              } else {
+                fallbackCopy(emailText, e.pageX, e.pageY);
+              }
+            });
+        
+            function fallbackCopy(text, x, y) {
+              const textarea = document.createElement("textarea");
+              textarea.value = text;
+              document.body.appendChild(textarea);
+              textarea.select();
+              try {
+                document.execCommand("copy");
+                showPopup(x, y);
+              } catch (err) {
+                alert("Copy failed");
+              }
+              document.body.removeChild(textarea);
+            }
+
+            function copyEmail(x, y) {
+              const emailText = email.textContent;
+
+              if (navigator.clipboard && window.isSecureContext) {
+                  navigator.clipboard.writeText(emailText).then(() => {
+                    showPopup(x, y);
+                      }).catch(() => {
+            fallbackCopy(emailText, x, y);
+            });
+            } else {
+              fallbackCopy(emailText, x, y);
+            }
+          }
+
+          email.addEventListener("touchstart", function (e) {
+            const touch = e.touches[0];
+            copyEmail(touch.pageX, touch.pageY);
+          });   
+        
+            function showPopup(x, y) {
+              popup.style.left = `${x + 10}px`;
+              popup.style.top = `${y + 10}px`;
+              popup.style.display = "block";
+              requestAnimationFrame(() => {
+                popup.style.opacity = "1";
+              });
+        
+              setTimeout(() => {
+                popup.style.opacity = "0";
+                setTimeout(() => {
+                  popup.style.display = "none";
+                }, 300);
+              }, 2000);
+            }
+          </script>
+            <li><strong>Instagram</strong>: <a href="https://www.instagram.com/kenishagabriella/" target="_blank">@kenishagabriella</a></li>
+            <li><strong>TikTok</strong>: <a href="https://www.tiktok.com/@kenoijam" target="_blank">@kenoijam</a></li>
+            <li><strong>YouTube</strong>: <a href="https://youtube.com/@kenoijam?si=weQgr9ZJpMn4n5aB" target="_blank">@kenoijam</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-nav">
+          <ul>
+            <li><strong>PAGES</strong></li>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="content.html">CONTENT</a></li>
+            <li><a href="artsandmedia.html">ARTS AND MEDIA</a></li>
+            <li><a href="modeling.html">MODELING</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-copyright">
+        <p>Copyright © 2026 <strong>Kenisha</strong>. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+  <!-- Interactive Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.3.27/dist/lenis.min.js"></script>
+  <script src="play.js"></script>
+  <script src="interactions.js"></script>
 </body>
 </html>

@@ -3,18 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Kenisha's Portfolio</title>
+  <title>Kenisha Gabriella | Portfolio</title>
+  <meta name="description" content="Content creator, producer, graphic designer and model based in Jakarta and Bandung.">
+  <link rel="icon" type="image/png" href="IMAGES/ICON.png">
   <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="animations.css"/>
+  <link rel="stylesheet" href="play.css"/>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+
   <header>
       <nav class="navbar">
-      <div class="logo"><a href="index.html"><img src="IMAGES/LOGO.png" style="width:128px;height:128px;" ></a></div>
-        <div class="burger" onclick="toggleMenu()">
-          <div class="bar"></div>
-          <div class="bar"></div>
-          <div class="bar"></div>
-        </div>
+      <div class="logo"><a href="index.html"><img src="IMAGES/LOGO.png" class="logo-img" alt="Kenisha, home"></a></div>
+        <button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks" onclick="toggleMenu()"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
 
   <!-- Navigation Links -->
       <ul class="nav-links" id="navLinks">
@@ -32,63 +34,150 @@
 </script>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
       <div class="hero-content">
         <div class="hero-text">
           <h1>Kenisha's <span class="domain">Portfolio</span></h1>
           <div class="hero-tags">
             <span><a href="content.html">CONTENT CREATOR</a></span>
+            <span><a href="content.html#on-a-budget">PRODUCER</a></span>
             <span><a href="artsandmedia.html">GRAPHIC DESIGNER</a></span>
             <span><a href="modeling.html">MODEL</a></span>
           </div>
         </div>
         <div class="hero-image">
-          <img src="IMAGES/PROFILE 1.png"/>
+          <button type="button" class="hero-bubble" aria-label="Say hello in another language"></button>
+          <img src="IMAGES/PROFILE 1.png" alt="Kenisha"/>
         </div>
+      </div>
+    </section>
+
+    <!-- Scrolling Marquee -->
+    <div class="marquee-section">
+      <div class="marquee-track">
+        <div class="marquee-content">
+          <span class="marquee-star">✦</span> CONTENT CREATOR
+          <span class="marquee-star">✦</span> PRODUCER
+          <span class="marquee-star">✦</span> GRAPHIC DESIGNER
+          <span class="marquee-star">✦</span> MODEL
+          <span class="marquee-star">✦</span> STORYTELLER
+          <span class="marquee-star">✦</span> CONTENT CREATOR
+          <span class="marquee-star">✦</span> PRODUCER
+          <span class="marquee-star">✦</span> GRAPHIC DESIGNER
+          <span class="marquee-star">✦</span> MODEL
+          <span class="marquee-star">✦</span> STORYTELLER
+        </div>
+        <div class="marquee-content" aria-hidden="true">
+          <span class="marquee-star">✦</span> CONTENT CREATOR
+          <span class="marquee-star">✦</span> PRODUCER
+          <span class="marquee-star">✦</span> GRAPHIC DESIGNER
+          <span class="marquee-star">✦</span> MODEL
+          <span class="marquee-star">✦</span> STORYTELLER
+          <span class="marquee-star">✦</span> CONTENT CREATOR
+          <span class="marquee-star">✦</span> PRODUCER
+          <span class="marquee-star">✦</span> GRAPHIC DESIGNER
+          <span class="marquee-star">✦</span> MODEL
+          <span class="marquee-star">✦</span> STORYTELLER
+        </div>
+      </div>
+    </div>
+
+    <!-- Desk: drag the objects, click to open -->
+    <section class="desk-section" id="desk">
+      <div class="desk-head">
+        <h2>My<span class="circle">Desk</span></h2>
+        <button type="button" class="play-btn ghost desk-tidy" hidden>Tidy up</button>
+        <p>Drag things around, or click one to open it.</p>
+      </div>
+      <div class="desk">
+        <div class="desk-mat"></div>
+
+        <a class="desk-item" href="content.html" draggable="false" style="--x:9%;--y:11%;--w:190px;--r:-5deg;--mx:5%;--my:3%;--mw:38%">
+          <span class="desk-art" style="view-transition-name:sticker-content"><svg viewBox="0 0 170 150" stroke="#084c61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <rect x="12" y="50" width="146" height="92" rx="6" fill="#cbebea"/>
+            <path d="M12 74H158M62 74V142M110 74V142" stroke-width="3"/>
+            <path d="M76 96L98 108L76 120Z" fill="#D84727"/>
+            <g class="clap-arm"><rect x="12" y="26" width="146" height="22" rx="4" fill="#f7eee3"/>
+            <path d="M34 26L22 48H44L56 26ZM78 26L66 48H88L100 26ZM122 26L110 48H132L144 26Z" fill="#084c61" stroke="none"/></g>
+          </svg></span><span class="desk-label">Content</span>
+        </a>
+
+        <a class="desk-item" href="artsandmedia.html" draggable="false" style="--x:39%;--y:15%;--w:240px;--r:3deg;--mx:50%;--my:6%;--mw:44%">
+          <span class="desk-art" style="view-transition-name:sticker-arts"><svg viewBox="0 0 220 170" stroke="#084c61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M12 22Q60 8 110 24Q160 8 208 22V156Q160 142 110 158Q60 142 12 156Z" fill="#fff"/>
+            <path d="M110 24V158" stroke-width="3"/>
+            <path d="M32 76Q46 62 60 76M70 76Q84 62 98 76M38 94Q65 118 92 94" fill="none" stroke="#D84727"/>
+            <path d="M128 58Q160 46 192 56M128 80Q160 68 192 78M128 102Q148 94 164 98" fill="none" stroke="#9fd8d6"/>
+            <g class="pencil"><path d="M166 100L174 84L214 28L228 38L188 94Z" fill="#D84727"/><path d="M166 100L174 84L188 94Z" fill="#f7eee3"/><path d="M206 39L220 49" stroke-width="3"/></g>
+          </svg></span><span class="desk-label">Arts and Media</span>
+        </a>
+
+        <a class="desk-item" href="modeling.html" draggable="false" style="--x:73%;--y:8%;--w:180px;--r:7deg;--mx:7%;--my:34%;--mw:38%">
+          <span class="desk-art" style="view-transition-name:sticker-modeling"><span class="polaroid"><span class="polaroid-tape"></span><img src="IMAGES/PROFILE 2.jpg" alt="" draggable="false"></span></span>
+          <span class="desk-label">Modeling</span>
+        </a>
+
+        <a class="desk-item desk-mail" href="#message" draggable="false" style="--x:23%;--y:57%;--w:190px;--r:6deg;--mx:52%;--my:40%;--mw:40%">
+          <span class="desk-art"><svg viewBox="0 0 160 116" stroke="#084c61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <rect x="8" y="22" width="144" height="86" rx="5" fill="#9fd8d6"/>
+            <path class="env-back" d="M10 22H150L80 -26Z" fill="#9fd8d6"/>
+            <g class="env-letter"><rect x="24" y="30" width="112" height="75" fill="#fff"/><path d="M40 46H104M40 58H118" stroke-width="3" stroke="#D84727"/></g>
+            <path d="M8 26V104Q8 108 12 108H148Q152 108 152 104V26L80 78Z" fill="#cbebea"/>
+            <path class="env-flap" d="M10 22H150L80 76Z" fill="#cbebea"/>
+          </svg></span><span class="desk-label">Leave me a note</span>
+        </a>
+
+        <a class="desk-item" href="https://kenoijam.github.io/Gratitude-Garden/v2/index.html" target="_blank" rel="noopener" draggable="false" style="--x:61%;--y:49%;--w:128px;--r:-3deg;--mx:35%;--my:67%;--mw:30%">
+          <span class="desk-art"><svg viewBox="0 0 120 170" stroke="#084c61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M60 116V48M60 98Q34 98 28 76Q54 74 60 98ZM60 88Q84 86 92 66Q66 64 60 88Z" fill="#7fbf8e"/>
+            <g class="bloom" fill="#f3a28f"><circle cx="60" cy="22" r="15"/><circle cx="79" cy="36" r="15"/><circle cx="72" cy="58" r="15"/><circle cx="48" cy="58" r="15"/><circle cx="41" cy="36" r="15"/><circle cx="60" cy="42" r="11" fill="#f7eee3"/></g>
+            <path d="M26 116H94L86 162H34Z" fill="#D84727"/><path d="M20 106H100V120H20Z" fill="#D84727"/>
+          </svg></span><span class="desk-label">Gratitude Garden</span>
+        </a>
       </div>
     </section>
 
     <section class="hello-section">
         <div class="photo-card">
-          <img src="IMAGES/PROFILE 2.jpg" style="width:300px;height:300px;"/>
+          <img src="IMAGES/PROFILE 2.jpg" alt="Kenisha smiling">
         </div>
         <div class="info-card">
           <h2><span class="underline">Hello!</span></h2>
           
           <div class="name-section info-section">
-            <strong>NAME</strong>
+            <strong>Name</strong>
             <div class="content">Kenisha Gabriella Wijaya</div>
           </div>
           
           <div class="languages-section info-section">
-            <strong>LANGUAGES</strong>
-            <div class="content">ENG, IDN, KOR</div>
+            <strong>Languages</strong>
+            <div class="content">English, Indonesian, Korean</div>
           </div>
           
           <div class="dob-section info-section">
-            <strong>D.O.B.</strong>
-            <div class="content">May 8, 2005</div>
+            <strong>Born in</strong>
+            <div class="content">2005</div>
           </div>
           
           <div class="loc-section info-section">
-            <strong>LOC.</strong>
-            <div class="content">Jakarta / Bandung</div>
+            <strong>Based in</strong>
+            <div class="content">Jakarta and Bandung</div>
           </div>
           
           <div class="interests-section info-section">
-            <strong>INTERESTS</strong>
-            <div class="content">Creating content, Modeling, & Designing</div>
+            <strong>Interests</strong>
+            <div class="content">Creating content, modeling and designing</div>
           </div>
           
           <div class="software-section info-section">
-            <strong>SOFTWARES</strong>
+            <strong>Software</strong>
             <div class="software-icons">
-              <span class="software-icon"><img src="SOFTWARES/SOFTWARE-01.png" style="width: 40px;"></span>
-              <span class="software-icon"><img src="SOFTWARES/SOFTWARE-02.png" style="width: 40px;"></span>
-              <span class="software-icon"><img src="SOFTWARES/SOFTWARE-03.png" style="width: 40px;"></span>
-              <span class="software-icon"><img src="SOFTWARES/SOFTWARE-04.png" style="width: 40px;"></span>
-              <span class="software-icon"><img src="SOFTWARES/SOFTWARE-05.png" style="width: 40px;"></span>
+              <span class="software-icon" tabindex="0" data-name="Illustrator"><img src="SOFTWARES/SOFTWARE-01.png" alt="Illustrator" style="width: 40px;"></span>
+              <span class="software-icon" tabindex="0" data-name="Canva"><img src="SOFTWARES/SOFTWARE-02.png" alt="Canva" style="width: 40px;"></span>
+              <span class="software-icon" tabindex="0" data-name="CapCut"><img src="SOFTWARES/SOFTWARE-03.png" alt="CapCut" style="width: 40px;"></span>
+              <span class="software-icon" tabindex="0" data-name="Photoshop"><img src="SOFTWARES/SOFTWARE-04.png" alt="Photoshop" style="width: 40px;"></span>
+              <span class="software-icon" tabindex="0" data-name="Premiere Pro"><img src="SOFTWARES/SOFTWARE-05.png" alt="Premiere Pro" style="width: 40px;"></span>
             </div>
           </div>
         </div>
@@ -99,48 +188,132 @@
       <p>I have a passion for creativity and aim to bring new ideas to life. Through my studies, projects, and content, I aim to blend design, storytelling, and technology to create visually compelling work.</p>
     </section>
 
+    <div class="path">
     <section class="education-section">
       <div class="arrow">
-      <img src="ELEMENTS/ARROW.png" class="g-arrow">
+      <img src="ELEMENTS/ARROW.png" class="g-arrow" alt="">
       </div>
       <h2><span class="highlight">Education</span></h2>
       <div class="education-item">
-        <div class="year-school">2008-2023</div>
-        <div class="school">CAHAYA BANGSA CLASSICAL SCHOOL</div>
+        <div class="year-school">2008–2023</div>
+        <div class="school">Cahaya Bangsa Classical School</div>
       </div>
       <div class="education-item">
-        <div class="year-school">2023-2027</div>
-        <div class="school">SAMPOERNA UNIVERSITY</div>
+        <div class="year-school">2023–2027</div>
+        <div class="school">Sampoerna University</div>
       </div>
     </section>
 
     <section class="work-section">
-      <img src="ELEMENTS/ARROW 2.png" class="e-arrow">
+      <img src="ELEMENTS/ARROW 2.png" class="e-arrow" alt="">
       <h2>Work <span class="highlight">Experience</span></h2>
       <div class="work-items">
         <div class="work-item">
           <div class="year-work">2023</div>
-          <div class="company">THE GAP PRODUCTION HOUSE</div>
+          <div class="company">The GAP Production House</div>
         </div>
         <div class="work-item">
           <div class="year-work">2024</div>
-          <div class="company">EDUQUIP</div>
+          <div class="company">Eduquip</div>
         </div>
         <div class="work-item">
           <div class="year-work">2025</div>
-          <div class="company">PROFECTO</div>
+          <div class="company">Profecto</div>
         </div>
       </div>
     </section>
+    </div>
 
     <section class="fun-facts-section">
-      <h2><span class="underline"><span class="highlight">Fun</span> Facts!</class></h2>
-      <ul>
-        <li>My favorite food is Sushi</li>
-        <li>I love singing and even sung at big church events, CLBK and CLBK 2</li>
-        <li>I self-taught myself Korean and am pretty fluent in the language now</li>
+      <h2><span class="underline"><span class="highlight">Fun</span> Facts!</span></h2>
+      <ul class="toys">
+        <li>
+          <div class="toy toy-sushi">
+            <button type="button" class="sushi" aria-label="Eat the salmon"><svg viewBox="0 0 90 64" stroke="#084c61" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><rect x="12" y="30" width="66" height="28" rx="13" fill="#fff"/><path d="M6 36Q8 8 45 8Q82 8 84 36Q66 28 45 30Q24 28 6 36Z" fill="#f08a6c"/><path d="M28 13L22 27M46 10L42 26M64 13L60 27" stroke="#f7d9cd"/></svg></button>
+            <button type="button" class="sushi" aria-label="Eat the tobikko"><svg viewBox="0 0 90 64" stroke="#084c61" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M13 32Q14 8 45 8Q76 8 77 32Z" fill="#D84727"/><g stroke="#b83a1d" stroke-width="1"><circle cx="19" cy="26" r="4.4" fill="#f58d3f"/><circle cx="25.5" cy="26" r="4.4" fill="#e8632c"/><circle cx="32.0" cy="27" r="4.4" fill="#f58d3f"/><circle cx="38.5" cy="26" r="4.4" fill="#f0793a"/><circle cx="45.0" cy="26" r="4.4" fill="#f0793a"/><circle cx="51.5" cy="27" r="4.4" fill="#e8632c"/><circle cx="58.0" cy="27" r="4.4" fill="#f0793a"/><circle cx="64.5" cy="26" r="4.4" fill="#e8632c"/><circle cx="71.0" cy="28" r="4.4" fill="#f58d3f"/><circle cx="22" cy="21" r="4.4" fill="#f0793a"/><circle cx="28.5" cy="20" r="4.4" fill="#f58d3f"/><circle cx="35.0" cy="20" r="4.4" fill="#f0793a"/><circle cx="41.5" cy="22" r="4.4" fill="#f58d3f"/><circle cx="48.0" cy="21" r="4.4" fill="#f0793a"/><circle cx="54.5" cy="20" r="4.4" fill="#f58d3f"/><circle cx="61.0" cy="21" r="4.4" fill="#e8632c"/><circle cx="67.5" cy="22" r="4.4" fill="#f58d3f"/><circle cx="29" cy="14" r="4.4" fill="#e8632c"/><circle cx="35.5" cy="15" r="4.4" fill="#e8632c"/><circle cx="42.0" cy="15" r="4.4" fill="#e8632c"/><circle cx="48.5" cy="14" r="4.4" fill="#f0793a"/><circle cx="55.0" cy="14" r="4.4" fill="#f58d3f"/></g><path d="M12 31H78V52Q78 60 70 60H20Q12 60 12 52Z" fill="#084c61"/><path d="M20 40H30M38 48H52M60 40H69" stroke="#2c6f82" stroke-width="2.5"/></svg></button>
+            <button type="button" class="sushi" aria-label="Eat the chuka wakame"><svg viewBox="0 0 90 64" stroke="#084c61" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M12 32Q8 20 20 18Q22 7 36 11Q46 3 56 11Q70 8 71 19Q82 22 78 32Z" fill="#5aa469"/><g fill="none" stroke-width="2.6"><path d="M19 28Q24 16 32 24T45 20" stroke="#a6d86f"/><path d="M34 16Q44 10 50 18T66 18" stroke="#a6d86f"/><path d="M48 28Q56 18 62 27T73 26" stroke="#2f7a49"/><path d="M26 21Q30 14 35 20" stroke="#2f7a49"/></g><g fill="#f7eee3" stroke="none"><circle cx="30" cy="27" r="1.8"/><circle cx="46" cy="14" r="1.8"/><circle cx="58" cy="23" r="1.8"/><circle cx="68" cy="16" r="1.5"/></g><path d="M12 31H78V52Q78 60 70 60H20Q12 60 12 52Z" fill="#084c61"/><path d="M20 40H30M38 48H52M60 40H69" stroke="#2c6f82" stroke-width="2.5"/></svg></button>
+            <button type="button" class="sushi" aria-label="Eat the tobikko"><svg viewBox="0 0 90 64" stroke="#084c61" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M13 32Q14 8 45 8Q76 8 77 32Z" fill="#D84727"/><g stroke="#b83a1d" stroke-width="1"><circle cx="19" cy="26" r="4.4" fill="#f58d3f"/><circle cx="25.5" cy="26" r="4.4" fill="#e8632c"/><circle cx="32.0" cy="27" r="4.4" fill="#f58d3f"/><circle cx="38.5" cy="26" r="4.4" fill="#f0793a"/><circle cx="45.0" cy="26" r="4.4" fill="#f0793a"/><circle cx="51.5" cy="27" r="4.4" fill="#e8632c"/><circle cx="58.0" cy="27" r="4.4" fill="#f0793a"/><circle cx="64.5" cy="26" r="4.4" fill="#e8632c"/><circle cx="71.0" cy="28" r="4.4" fill="#f58d3f"/><circle cx="22" cy="21" r="4.4" fill="#f0793a"/><circle cx="28.5" cy="20" r="4.4" fill="#f58d3f"/><circle cx="35.0" cy="20" r="4.4" fill="#f0793a"/><circle cx="41.5" cy="22" r="4.4" fill="#f58d3f"/><circle cx="48.0" cy="21" r="4.4" fill="#f0793a"/><circle cx="54.5" cy="20" r="4.4" fill="#f58d3f"/><circle cx="61.0" cy="21" r="4.4" fill="#e8632c"/><circle cx="67.5" cy="22" r="4.4" fill="#f58d3f"/><circle cx="29" cy="14" r="4.4" fill="#e8632c"/><circle cx="35.5" cy="15" r="4.4" fill="#e8632c"/><circle cx="42.0" cy="15" r="4.4" fill="#e8632c"/><circle cx="48.5" cy="14" r="4.4" fill="#f0793a"/><circle cx="55.0" cy="14" r="4.4" fill="#f58d3f"/></g><path d="M12 31H78V52Q78 60 70 60H20Q12 60 12 52Z" fill="#084c61"/><path d="M20 40H30M38 48H52M60 40H69" stroke="#2c6f82" stroke-width="2.5"/></svg></button>
+            <button type="button" class="sushi" aria-label="Eat the chuka wakame"><svg viewBox="0 0 90 64" stroke="#084c61" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M12 32Q8 20 20 18Q22 7 36 11Q46 3 56 11Q70 8 71 19Q82 22 78 32Z" fill="#5aa469"/><g fill="none" stroke-width="2.6"><path d="M19 28Q24 16 32 24T45 20" stroke="#a6d86f"/><path d="M34 16Q44 10 50 18T66 18" stroke="#a6d86f"/><path d="M48 28Q56 18 62 27T73 26" stroke="#2f7a49"/><path d="M26 21Q30 14 35 20" stroke="#2f7a49"/></g><g fill="#f7eee3" stroke="none"><circle cx="30" cy="27" r="1.8"/><circle cx="46" cy="14" r="1.8"/><circle cx="58" cy="23" r="1.8"/><circle cx="68" cy="16" r="1.5"/></g><path d="M12 31H78V52Q78 60 70 60H20Q12 60 12 52Z" fill="#084c61"/><path d="M20 40H30M38 48H52M60 40H69" stroke="#2c6f82" stroke-width="2.5"/></svg></button>
+            <button type="button" class="sushi" aria-label="Eat the salmon"><svg viewBox="0 0 90 64" stroke="#084c61" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><rect x="12" y="30" width="66" height="28" rx="13" fill="#fff"/><path d="M6 36Q8 8 45 8Q82 8 84 36Q66 28 45 30Q24 28 6 36Z" fill="#f08a6c"/><path d="M28 13L22 27M46 10L42 26M64 13L60 27" stroke="#f7d9cd"/></svg></button>
+            <div class="sushi-empty" hidden>All eaten!<button type="button" class="play-btn">Order more</button></div>
+          </div>
+          <div class="fact-text">My favorite food is sushi, especially tobikko, chuka wakame and salmon</div>
+          <div class="fact-hint">Click a piece to eat it</div>
+        </li>
+        <li>
+          <div class="toy toy-mic">
+            <button type="button" class="mic" aria-label="Sing into the mic">
+              <svg viewBox="0 0 120 170" fill="none" stroke="#084c61" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M46 78L52 158Q60 166 68 158L74 78Z" fill="#084c61"/>
+                <rect x="54" y="98" width="12" height="18" rx="5" fill="#D84727" stroke="none"/>
+                <circle cx="60" cy="42" r="35" fill="#f7eee3"/>
+                <clipPath id="grille"><circle cx="60" cy="42" r="33"/></clipPath><path clip-path="url(#grille)" d="M-75 0L15 90M15 0L-75 90M-62 0L28 90M28 0L-62 90M-49 0L41 90M41 0L-49 90M-36 0L54 90M54 0L-36 90M-23 0L67 90M67 0L-23 90M-10 0L80 90M80 0L-10 90M3 0L93 90M93 0L3 90M16 0L106 90M106 0L16 90M29 0L119 90M119 0L29 90M42 0L132 90M132 0L42 90M55 0L145 90M145 0L55 90M68 0L158 90M158 0L68 90M81 0L171 90M171 0L81 90M94 0L184 90M184 0L94 90M107 0L197 90M197 0L107 90M120 0L210 90M210 0L120 90" stroke="#7fb0b8" stroke-width="2.2"/><circle cx="60" cy="42" r="35"/><path d="M38 28Q43 19 52 16" stroke="#fff" stroke-width="6"/>
+                <path d="M34 72H86L80 86H40Z" fill="#D84727"/>
+              </svg>
+            </button>
+          </div>
+          <div class="fact-text">I love singing and even sung at big church events, CLBK and CLBK 2</div>
+          <div class="fact-hint">Tap the mic (sound on)</div>
+        </li>
+        <li>
+          <div class="toy toy-korean">
+            <button type="button" class="kr-card" aria-pressed="false"><span class="kr-inner"><span class="kr-face" lang="ko">안녕하세요</span><span class="kr-face kr-back">Hello<small>annyeonghaseyo</small></span></span></button>
+            <button type="button" class="kr-card" aria-pressed="false"><span class="kr-inner"><span class="kr-face" lang="ko">반가워요</span><span class="kr-face kr-back">Nice to meet you<small>bangawoyo</small></span></span></button>
+            <button type="button" class="kr-card" aria-pressed="false"><span class="kr-inner"><span class="kr-face" lang="ko">감사합니다</span><span class="kr-face kr-back">Thank you<small>gamsahamnida</small></span></span></button>
+            <button type="button" class="kr-card" aria-pressed="false"><span class="kr-inner"><span class="kr-face" lang="ko">재미있어요</span><span class="kr-face kr-back">This is fun<small>jaemiisseoyo</small></span></span></button>
+          </div>
+          <div class="fact-text">I self-taught myself Korean and am pretty fluent in the language now</div>
+          <div class="fact-hint">Click a card to see what it means</div>
+        </li>
+        <li>
+          <div class="toy toy-crown">
+            <button type="button" class="crown-me" aria-pressed="false" aria-label="Put the crown on">
+              <svg class="family" viewBox="0 0 280 200" fill="none" stroke="#084c61" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <g class="bro">
+                  <path d="M14 200V178Q16 146 66 146Q112 146 116 178V200Z" fill="#084c61"/>
+                  <rect x="26" y="42" width="78" height="96" rx="38" fill="#f7eee3"/>
+                  <path d="M24 86Q14 30 62 26Q112 24 106 84Q98 74 96 60Q70 66 50 54Q38 66 24 86Z" fill="#084c61"/>
+                  <g transform="translate(65 94) scale(1)" fill="none"><path d="M-21 2Q-12 -8 -4 2M4 2Q12 -8 21 2"/><path d="M-13 15Q0 27 13 15"/></g><g class="specs" stroke-width="3"><rect x="39" y="83" width="23" height="19" rx="8"/><rect x="68" y="83" width="23" height="19" rx="8"/><path d="M62 91H68M39 90L27 87M91 90L103 87"/></g>
+                </g>
+                <g class="bro bro-2">
+                  <path d="M164 200V184Q168 152 214 152Q264 152 266 184V200Z" fill="#D84727"/>
+                  <rect x="176" y="52" width="78" height="94" rx="38" fill="#f7eee3"/>
+                  <path d="M174 98Q166 44 214 38Q264 42 256 98Q249 90 247 72L236 78L228 66L214 78L203 66L192 78L183 72Q181 90 174 98Z" fill="#084c61"/>
+                  <g transform="translate(215 104) scale(1)" fill="none"><path d="M-21 2Q-12 -8 -4 2M4 2Q12 -8 21 2"/><path d="M-13 15Q0 27 13 15"/></g><g class="specs" stroke-width="3"><rect x="189" y="93" width="23" height="19" rx="8"/><rect x="218" y="93" width="23" height="19" rx="8"/><path d="M212 101H218M189 100L177 97M241 100L253 97"/></g>
+                </g>
+                <g class="sis">
+                  <path d="M100 200Q90 96 140 94Q190 96 180 200Z" fill="#084c61"/>
+                  <path d="M108 200Q112 186 140 186Q168 186 172 200Z" fill="#f4cf6b"/>
+                  <rect x="107" y="104" width="66" height="78" rx="32" fill="#f7eee3"/>
+                  <path d="M105 146Q104 104 140 100Q176 104 175 146Q160 136 150 116Q132 138 105 146Z" fill="#084c61"/>
+                  <g transform="translate(140 150) scale(0.85)" fill="none"><path d="M-21 2Q-12 -8 -4 2M4 2Q12 -8 21 2"/><path d="M-13 15Q0 27 13 15"/></g>
+                  <g transform="translate(111 64) scale(.48)"><g class="crown" fill="#f4cf6b" stroke-width="7"><path d="M12 70L6 22L36 44L60 10L84 44L114 22L108 70Z"/><g fill="#D84727" stroke-width="4"><circle cx="6" cy="20" r="6"/><circle cx="60" cy="9" r="6"/><circle cx="114" cy="20" r="6"/></g></g></g>
+                </g>
+              </svg>
+            </button>
+          </div>
+          <div class="fact-text">I’m the youngest and the only daughter, with two older brothers</div>
+          <div class="fact-hint">Click to put the crown on</div>
+        </li>
       </ul>
     </section>
+
+    <!-- Say hi -->
+    <section class="hi-section" id="message">
+      <h2>Leave me a <span class="highlight">note</span></h2>
+      <p class="hi-intro">It goes straight to my inbox.</p>
+      <form class="note-form">
+        <label for="note-email">Your email</label>
+        <input id="note-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="note-text">Your note</label>
+        <textarea id="note-text" name="message" rows="5" maxlength="3000" placeholder="Hi Kenisha!" required></textarea>
+        <input class="note-trap" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="play-btn">Send it</button>
+        <p class="note-status" role="status"></p>
+      </form>
+    </section>
+
+  </main>
 
   <footer>
       <div class="footer-container">
@@ -217,7 +390,7 @@
               }, 2000);
             }
           </script>
-            <li><strong>Instagram</strong>: <a href="https://www.instagram.com/kenisha_g.w/" target="_blank">@kenisha.g_w</a></li>
+            <li><strong>Instagram</strong>: <a href="https://www.instagram.com/kenishagabriella/" target="_blank">@kenishagabriella</a></li>
             <li><strong>TikTok</strong>: <a href="https://www.tiktok.com/@kenoijam" target="_blank">@kenoijam</a></li>
             <li><strong>YouTube</strong>: <a href="https://youtube.com/@kenoijam?si=weQgr9ZJpMn4n5aB" target="_blank">@kenoijam</a></li>
           </ul>
@@ -235,8 +408,15 @@
       </div>
 
       <div class="footer-copyright">
-        <p>Copyright © 2025 <strong>Kenisha</strong>. All Rights Reserved.</p>
+        <p>Copyright © 2026 <strong>Kenisha</strong>. All Rights Reserved.</p>
       </div>
     </footer>
+
+  <!-- Interactive Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.3.27/dist/lenis.min.js"></script>
+  <script src="play.js"></script>
+  <script src="interactions.js"></script>
 </body>
 </html>

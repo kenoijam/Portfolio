@@ -3,19 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Kenisha's Portfolio</title>
+  <title>Cooldown Podcast | Kenisha Gabriella</title>
+  <meta name="description" content="I edit &quot;Cooldown Podcast&quot; for Youtube and Spotify as well as the Youtube shorts, IG reels and Tiktok content.">
+  <link rel="icon" type="image/png" href="IMAGES/ICON.png">
   <link rel="stylesheet" href="COOLDOWN.css"/>
+  <link rel="stylesheet" href="animations.css"/>
+  <link rel="stylesheet" href="play.css"/>
 </head>
 
 <body>
+<a class="skip" href="#main">Skip to content</a>
   <header>
       <nav class="navbar">
-      <div class="logo"><a href="index.html"><img src="IMAGES/LOGO.png" style="width:128px;height:128px;" ></a></div>
-        <div class="burger" onclick="toggleMenu()">
-          <div class="bar"></div>
-          <div class="bar"></div>
-          <div class="bar"></div>
-        </div>
+      <div class="logo"><a href="index.html"><img src="IMAGES/LOGO.png" class="logo-img" alt="Kenisha, home"></a></div>
+        <button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks" onclick="toggleMenu()"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
 
   <!-- Navigation Links -->
       <ul class="nav-links" id="navLinks">
@@ -33,44 +34,24 @@
 </script>
   </header>
 
-  <a href="artsandmedia.html" class="back-button" title="Back to More Projects">
-    &#8592;
-  </a>
-
-  <section class="artsandmedia">
-    <div class="title-page">
-      <div class="title-content-horizontal">
-      <div class="qrcode">
-          <a href="https://youtube.com/@cooldownpodcast?si=Uy9EYX-qn_R0PVF1" target="_blank">
-            <img src="QRCODES/COOLDOWN PODCAST.png"></a>
-        </div>
-      <div class="content-header">
-      <h2 class="content-title">Cooldown</h2>
-      <h2 class="content-title sub">Podcast</h2>
-      </div>
+<main id="main">
+  <article class="case">
+    <div class="case-text">
+      <a class="case-back" href="artsandmedia.html"><span aria-hidden="true">←</span> All projects</a>
+      <h1>Cooldown <em>Podcast</em></h1>
+      <p class="case-synopsis">I edit "Cooldown Podcast" for Youtube and Spotify as well as the Youtube shorts, IG reels and Tiktok content.</p>
+      <dl class="case-facts">
+        <div><dt>My job</dt><dd>Graphic Designer<br>Video Editor<br>Copywriter</dd></div>
+        <div><dt>When</dt><dd>2023 – 2024</dd></div>
+      </dl>
+      <a class="play-btn case-link" href="https://youtube.com/@cooldownpodcast?si=Uy9EYX-qn_R0PVF1" target="_blank" rel="noopener">Watch on YouTube</a>
     </div>
-    </div>
-  <div class="content-section">
-    <div class="content-block">
-        <h2 class="h2"><span class="underline">Synopsis</span></h2>
-        <p>I edit "Cooldown Podcast"
-          for Youtube and Spotify<br>
-          as well as the Youtube shorts,
-          IG reels and Tiktok content.</p>
-      </div>
-    </div>
-      <div class="job-block">
-        <h2 class="h2">My<span class="circle">Job</span></h2>
-        <p>Graphic Designer<br>
-          Video Editor<br>
-          Copywritter
-        </p>
-      </div>
-    <div class="calender">
-      <p>2023 - 2024</p>
-  </div>
-
-  </section>
+    <button type="button" class="case-art" data-full="WEB/ARTSANDMEDIA/COOLDOWN LARGE.jpg" aria-label="See the Cooldown Podcast artwork bigger">
+      <img src="WEB/ARTSANDMEDIA/COOLDOWN LARGE.jpg" alt="Collage of my work for Cooldown Podcast">
+      <span class="case-zoom">Click to zoom in</span>
+    </button>
+  </article>
+</main>
 
 <footer>
     <div class="footer-container">
@@ -147,7 +128,7 @@
               }, 2000);
             }
           </script>
-          <li><strong>Instagram</strong>: <a href="https://www.instagram.com/kenisha_g.w/" target="_blank">@kenisha.g_w</a></li>
+          <li><strong>Instagram</strong>: <a href="https://www.instagram.com/kenishagabriella/" target="_blank">@kenishagabriella</a></li>
           <li><strong>TikTok</strong>: <a href="https://www.tiktok.com/@kenoijam" target="_blank">@kenoijam</a></li>
           <li><strong>YouTube</strong>: <a href="https://youtube.com/@kenoijam?si=weQgr9ZJpMn4n5aB" target="_blank">@kenoijam</a></li>
         </ul>
@@ -165,10 +146,17 @@
     </div>
 
     <div class="footer-copyright">
-      <p>Copyright © 2025 <strong>Kenisha</strong>. All Rights Reserved.</p>
+      <p>Copyright © 2026 <strong>Kenisha</strong>. All Rights Reserved.</p>
     </div>
   </footer>
 </div>
+
+  <!-- Interactive Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.3.27/dist/lenis.min.js"></script>
+  <script src="play.js"></script>
+  <script src="interactions.js"></script>
 </body>
 </html>
 </div>
