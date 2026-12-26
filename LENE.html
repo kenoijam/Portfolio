@@ -53,100 +53,16 @@
   </article>
 </main>
 
-<footer>
-    <div class="footer-container">
-      <div class="footer-contacts">
-        <ul class="socials">
-          <li><strong>SOCIALS</strong></li>
-          <li><strong>Email</strong>: <span id="email">kenishagabriellaw@gmail.com</span></li>
-          <div id="popup"><strong>Email copied to clipboard!</strong></div>
-          <script>
-            const email = document.getElementById("email");
-            const popup = document.getElementById("popup");
-        
-            email.addEventListener("click", function (e) {
-              const emailText = email.textContent;
-        
-              // Fallback-compatible copy logic
-              if (navigator.clipboard && window.isSecureContext) {
-                navigator.clipboard.writeText(emailText).then(() => {
-                  showPopup(e.pageX, e.pageY);
-                }).catch(err => {
-                  fallbackCopy(emailText, e.pageX, e.pageY);
-                });
-              } else {
-                fallbackCopy(emailText, e.pageX, e.pageY);
-              }
-            });
-        
-            function fallbackCopy(text, x, y) {
-              const textarea = document.createElement("textarea");
-              textarea.value = text;
-              document.body.appendChild(textarea);
-              textarea.select();
-              try {
-                document.execCommand("copy");
-                showPopup(x, y);
-              } catch (err) {
-                alert("Copy failed");
-              }
-              document.body.removeChild(textarea);
-            }
-
-            function copyEmail(x, y) {
-              const emailText = email.textContent;
-
-              if (navigator.clipboard && window.isSecureContext) {
-                  navigator.clipboard.writeText(emailText).then(() => {
-                    showPopup(x, y);
-                      }).catch(() => {
-            fallbackCopy(emailText, x, y);
-            });
-            } else {
-              fallbackCopy(emailText, x, y);
-            }
-          }
-
-          email.addEventListener("touchstart", function (e) {
-            const touch = e.touches[0];
-            copyEmail(touch.pageX, touch.pageY);
-          });   
-        
-            function showPopup(x, y) {
-              popup.style.left = `${x + 10}px`;
-              popup.style.top = `${y + 10}px`;
-              popup.style.display = "block";
-              requestAnimationFrame(() => {
-                popup.style.opacity = "1";
-              });
-        
-              setTimeout(() => {
-                popup.style.opacity = "0";
-                setTimeout(() => {
-                  popup.style.display = "none";
-                }, 300);
-              }, 2000);
-            }
-          </script>
-          <li><strong>Instagram</strong>: <a href="https://www.instagram.com/kenishagabriella/" target="_blank">@kenishagabriella</a></li>
-          <li><strong>TikTok</strong>: <a href="https://www.tiktok.com/@kenoijam" target="_blank">@kenoijam</a></li>
-          <li><strong>YouTube</strong>: <a href="https://youtube.com/@kenoijam?si=weQgr9ZJpMn4n5aB" target="_blank">@kenoijam</a></li>
-        </ul>
-      </div>
-      
-      <div class="footer-nav">
-        <ul>
-          <li><strong>PAGES</strong></li>
-          <li><a href="index.html">HOME</a></li>
-          <li><a href="content.html">CONTENT</a></li>
-          <li><a href="artsandmedia.html">ARTS AND MEDIA</a></li>
-          <li><a href="modeling.html">MODELING</a></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="footer-copyright">
-      <p>Copyright © 2026 <strong>Kenisha</strong>. All Rights Reserved.</p>
+<footer class="foot">
+    <button type="button" class="foot-email"><span id="email">kenishagabriellaw@gmail.com</span> <span class="foot-copy" aria-live="polite">Copy</span></button>
+    <div class="foot-line">
+      <p>© 2026 Kenisha Gabriella</p>
+      <ul>
+        <li><a href="https://www.instagram.com/kenishagabriella/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@kenoijam" target="_blank" rel="noopener">TikTok</a></li>
+        <li><a href="https://youtube.com/@kenoijam" target="_blank" rel="noopener">YouTube</a></li>
+      </ul>
+      <button type="button" class="foot-top">Back to top <span aria-hidden="true">↑</span></button>
     </div>
   </footer>
 </div>

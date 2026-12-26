@@ -271,12 +271,69 @@
       me.setAttribute('aria-pressed', String(on));
     });
 
-    // Korean cards
-    $$('.kr-card').forEach(function (c) {
-      c.addEventListener('click', function () {
-        c.setAttribute('aria-pressed', String(c.getAttribute('aria-pressed') !== 'true'));
+    // Favorite quote: a jar of notes, each one from a #todaysthankfulness video
+    var NOTES = [
+      ['catching a mosquito on the first try', 'rXpx9XiT98A'],
+      ['my oldest brother’s wedding', 'vUXS7_fyLw4'],
+      ['the crochet sprout my friend gave me', 'aanPt4CpctU'],
+      ['a holiday while my laptop was broken', 'eHk8R056Oc8'],
+      ['the paper flowers I made', 'A9FKKs68tGg'],
+      ['riding the Whoosh back to Jakarta', '0bwC8BckWUg'],
+      ['all the love for On a Budget', 'GmC55ouRDwk']
+    ];
+    // One note is always out to read; clicking folds it and drops it in the jar
+    var jar = $('.jar');
+    if (jar) {
+      var box = jar.parentNode, paper = $('.jar-note', box), slips = $$('.slip', jar), hint = $('.fact-hint', box.parentNode), ask = hint.textContent, done = $('.sushi-empty', box), dropped = 0;
+      var write = function () {
+        var n = NOTES[dropped], full = !n;
+        box.classList.toggle('full', full);
+        paper.hidden = full;
+        hint.textContent = full ? 'The jar is full!' : ask;
+        if (full) return;
+        $('span', paper).textContent = n[0];
+        $('a', paper).href = 'https://www.youtube.com/shorts/' + n[1];
+      };
+      write();
+      $('button', done).addEventListener('click', function (e) {
+        e.stopPropagation(); // this click shouldn't drop a note as well
+        dropped = 0;
+        slips.forEach(function (s) { s.classList.remove('in'); });
+        done.hidden = true;
+        box.classList.remove('gone');
+        write();
+        jar.focus({ preventScroll: true });
       });
-    });
+      box.addEventListener('click', function (e) {
+        if (e.target.closest('a')) return;
+        if (dropped === NOTES.length) return;
+        if (!calm && paper.animate) {
+          var fold = paper.cloneNode(true);
+          fold.setAttribute('aria-hidden', 'true');
+          fold.removeAttribute('aria-live');
+          box.append(fold);
+          fold.animate([
+            { transform: 'none' },
+            { transform: 'translateY(-4px) scale(.45, .4)', offset: 0.45 },
+            { transform: 'translateY(48px) scale(.12, .16) rotate(24deg)' }
+          ], { duration: 380, easing: 'ease-in', fill: 'forwards' }).onfinish = fold.remove.bind(fold);
+        }
+        slips[dropped++].classList.add('in');
+        write();
+        // Full: time to read the label, then the jar is put away
+        if (dropped === NOTES.length) setTimeout(function () {
+          var focused = document.activeElement === jar;
+          box.classList.add('gone');
+          setTimeout(function () {
+            done.hidden = false;
+            if (focused) $('button', done).focus({ preventScroll: true });
+          }, calm ? 0 : 300);
+        }, 4000);
+        if (!calm && paper.animate) paper.animate([
+          { transform: 'translateY(-140px) rotate(-5deg)' }, { transform: 'none' }
+        ], { duration: 450, delay: 420, easing: 'cubic-bezier(.34, 1.3, .64, 1)', fill: 'backwards' });
+      });
+    }
   }
 
   /* ======================================
@@ -636,6 +693,35 @@
     box.addEventListener('click', function () { box.close(); });
   }
 
+  /* ======================================
+     FOOTER — copy my email, back to top
+     ====================================== */
+  function initFooter() {
+    var btn = $('.foot-email'), top = $('.foot-top');
+    if (!btn || !top) return;
+    var label = $('.foot-copy', btn), mail = $('#email', btn), timer;
+    btn.addEventListener('click', function () {
+      var text = mail.textContent.trim();
+      function say(word) {
+        label.textContent = word;
+        clearTimeout(timer);
+        timer = setTimeout(function () { label.textContent = 'Copy'; }, 2000);
+      }
+      function failed() { // no clipboard access: select it so they can copy it themselves
+        getSelection().selectAllChildren(mail);
+        say('Selected');
+      }
+      if (!navigator.clipboard) return failed();
+      navigator.clipboard.writeText(text).then(function () { say('Copied!'); }, failed);
+    });
+    top.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
+      var logo = $('.navbar a');
+      if (logo) logo.focus({ preventScroll: true });
+    });
+  }
+
+  initFooter();
   initScroll();
   initHero();
   initMenu();

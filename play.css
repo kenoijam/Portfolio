@@ -23,7 +23,7 @@
 .play-btn.ghost:hover { background: #084c61; color: #f7eee3; }
 .play-btn[hidden] { display: none; }
 
-:is(.play-btn, .desk-item, .dock-item, .sushi, .mic, .kr-card):focus-visible {
+:is(.play-btn, .desk-item, .dock-item, .sushi, .mic, .jar):focus-visible {
   outline: 3px solid #D84727;
   outline-offset: 4px;
 }
@@ -415,33 +415,33 @@ body:has(.artsandmedia) .page-head { background: #cbebea; }
 .mic:active { scale: .94; }
 .music-note { position: absolute; left: calc(50% - 14px); top: 36%; font: 40px/1 Arial, sans-serif; pointer-events: none; }
 
-.toy-korean { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: stretch; }
-.kr-card { perspective: 600px; min-width: 0; }
-.kr-inner {
-  display: block;
-  position: relative;
-  height: 100%;
-  min-height: 80px;
-  transform-style: preserve-3d;
-  transition: transform .5s cubic-bezier(.34, 1.3, .64, 1);
+/* the note sits above a small jar; once every note is in, the lid goes on and the jar grows */
+.toy.toy-jar { align-items: flex-end; overflow: hidden; cursor: pointer; }
+.jar { height: 170px; transform-origin: 50% 100%; scale: .57; transition: scale .4s cubic-bezier(.34, 1.4, .64, 1); }
+.jar svg { display: block; height: 100%; width: auto; overflow: visible; }
+.toy-jar:hover .jar { scale: .6; }
+.full .jar { scale: 1; transition-delay: .7s; }
+.toy-jar.full, .toy-jar.full .jar { cursor: default; }
+.toy-jar.full:hover .jar { scale: 1; }
+.toy-jar.gone .jar, .toy-jar.gone:hover .jar { scale: 0; opacity: 0; visibility: hidden; transition: scale .28s ease-in, opacity .28s, visibility 0s .28s; }
+.lid { opacity: 0; transform: translateY(-60px); }
+.full .lid { opacity: 1; transform: none; transition: transform .4s cubic-bezier(.34, 1.4, .64, 1) .75s, opacity .1s .75s; }
+.jar-label { opacity: 0; transform: rotate(-14deg) scale(1.5); transform-box: fill-box; transform-origin: center; font: 16px 'MauritiusItalic', serif; }
+.full .jar-label { opacity: 1; transform: rotate(-3deg); transition: transform .35s cubic-bezier(.34, 1.4, .64, 1) 1.2s, opacity .12s 1.2s; }
+.slip { opacity: 0; transform-box: fill-box; transform-origin: center; }
+.slip.in { opacity: 1; animation: drop .55s .34s backwards; }
+@keyframes drop {
+  from { opacity: 0; transform: translateY(-100px) rotate(-50deg); }
+  8% { opacity: 1; }
+  60% { transform: none; animation-timing-function: ease-out; }
+  78% { transform: translateY(-9px) rotate(5deg); animation-timing-function: ease-in; }
+  to { transform: none; }
 }
-.kr-card[aria-pressed="true"] .kr-inner { transform: rotateY(180deg); }
-.kr-face {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  border-radius: 10px;
-  background: #084c61;
-  color: #f7eee3;
-  font: bold 17px/1.35 Arial, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
-}
-.kr-back { background: #f7eee3; color: #084c61; transform: rotateY(180deg); font-size: 15px; }
-.kr-back small { font-weight: normal; font-size: 12px; }
+.jar-note { position: absolute; z-index: 1; top: 12px; left: 50%; width: min(86%, 250px); box-sizing: border-box; translate: -50% 0; rotate: -1.5deg; padding: 11px 14px 8px; background: #f7eee3; color: #084c61; text-align: center; box-shadow: 0 4px 10px rgba(4, 34, 44, .2); }
+.jar-note[hidden] { display: none; }
+.jar-note span { display: block; font: 21px/1.1 'MauritiusItalic', serif; text-wrap: balance; }
+.jar-note a { display: inline-block; padding: 5px 8px 3px; color: inherit; font: 13px/1.2 Arial, Helvetica, sans-serif; text-underline-offset: 3px; }
+.jar-note a:hover { color: #b5341a; }
 
 /* the crown floats above, then drops on while the brothers cheer */
 .toy-crown { padding: 0; overflow: hidden; align-items: flex-end; }
@@ -806,3 +806,33 @@ button.burger { border: 0; padding: 12px; background: none; }
 }
 main#main { padding-bottom: 0; }
 #main.garden-page .title-page { min-height: max(560px, calc(100svh - var(--header, 176px))); }
+
+/* ======================================
+   FOOTER
+   ====================================== */
+.foot { padding: 56px clamp(24px, 6vw, 96px) 28px; background: #084c61; color: #cbebea; font: 16px/1.4 Arial, Helvetica, sans-serif; }
+.foot button { border: 0; padding: 0; background: none; color: inherit; font: inherit; }
+.foot .foot-email { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; text-align: left; }
+.foot #email { color: #f7eee3; font: clamp(27px, 5vw, 64px)/1.1 'MauritiusItalic', serif; text-decoration: none; user-select: text; }
+.foot-copy { min-width: 3.6em; padding: 8px 16px; border: 2px solid #cbebea; border-radius: 20px; font-weight: bold; text-align: center; transition: background-color .2s, border-color .2s, color .2s; }
+.foot-email:is(:hover, :focus-visible) .foot-copy { background: #D84727; border-color: #D84727; color: #fff; }
+.foot-line { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px; margin-top: 44px; }
+.foot-line p { margin: 0; padding: 0; font: inherit; }
+.foot-line ul { display: flex; gap: 28px; margin: 0; padding: 0; list-style: none; }
+.foot-line a { color: inherit; text-decoration: none; }
+.foot-line :is(a, .foot-top) { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; }
+.foot-line :is(a, .foot-top):hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 768px) {
+  .foot { padding: 44px 24px 20px; }
+  .foot-line { margin-top: 28px; }
+  .foot-line ul { order: -1; width: 100%; }
+}
+@media (max-width: 520px) { .foot #email { font-size: clamp(19px, 6.2vw, 32px); } }
+
+/* Very small phones */
+@media (max-width: 360px) {
+  .dock-item { width: 118px; }
+  .dock-item .desk-art { width: 104px; }
+  .garden-page .title-page { overflow: hidden; }
+  .garden-page h2 { font-size: 40px; }
+}
